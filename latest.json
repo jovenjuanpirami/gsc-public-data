@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-19T11:30:55.084Z",
+  "generated_at": "2026-12-20T11:40:28.945Z",
   "property": "https://artu.ai/",
   "window": {
-    "start": "2026-11-21",
-    "end": "2026-12-16",
+    "start": "2026-11-22",
+    "end": "2026-12-17",
     "days": 28
   },
   "totals": {
-    "clicks": 268,
-    "impressions": 30157,
-    "ctr": 0.0089
+    "clicks": 277,
+    "impressions": 32123,
+    "ctr": 0.0086
   },
   "top_queries": [
     {
       "query": "artu",
-      "clicks": 46,
-      "impressions": 1205,
-      "ctr": 0.0382,
-      "position": 4.89
+      "clicks": 44,
+      "impressions": 1201,
+      "ctr": 0.0366,
+      "position": 4.87
     },
     {
       "query": "artu ai",
       "clicks": 11,
-      "impressions": 20,
-      "ctr": 0.55,
-      "position": 12.3
+      "impressions": 19,
+      "ctr": 0.5789,
+      "position": 12.89
     },
     {
       "query": "monto máximo para pagar en efectivo ley antilavado 2026",
-      "clicks": 5,
-      "impressions": 196,
-      "ctr": 0.0255,
-      "position": 2.94
+      "clicks": 6,
+      "impressions": 202,
+      "ctr": 0.0297,
+      "position": 2.83
     },
     {
       "query": "lfpiorpi",
       "clicks": 4,
-      "impressions": 2374,
+      "impressions": 2414,
       "ctr": 0.0017,
-      "position": 9.25
+      "position": 9.21
     },
     {
       "query": "ley antilavado",
       "clicks": 2,
-      "impressions": 1165,
-      "ctr": 0.0017,
-      "position": 8.54
+      "impressions": 1391,
+      "ctr": 0.0014,
+      "position": 8.65
     },
     {
       "query": "ley antilavado 2026",
       "clicks": 2,
-      "impressions": 539,
-      "ctr": 0.0037,
-      "position": 9.41
+      "impressions": 642,
+      "ctr": 0.0031,
+      "position": 9.43
     },
     {
       "query": "art 32 ley antilavado",
       "clicks": 1,
-      "impressions": 14,
-      "ctr": 0.0714,
-      "position": 5.5
+      "impressions": 13,
+      "ctr": 0.0769,
+      "position": 5.38
     },
     {
       "query": "artículo 17 ley antilavado",
@@ -78,9 +78,16 @@
     {
       "query": "cuanto es el maximo de efectivo que puedes llevar encima",
       "clicks": 1,
-      "impressions": 3,
-      "ctr": 0.3333,
-      "position": 4.33
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 4.25
+    },
+    {
+      "query": "es de un año",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 5
     },
     {
       "query": "la mas actual",
@@ -92,16 +99,16 @@
     {
       "query": "ley antilavado de dinero 2026",
       "clicks": 1,
-      "impressions": 32,
-      "ctr": 0.0313,
-      "position": 10.41
+      "impressions": 39,
+      "ctr": 0.0256,
+      "position": 10.33
     },
     {
       "query": "ley federal de prevencion e identificacion de operaciones con recursos ilicitos 2026",
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 10.5
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 10.6
     },
     {
       "query": "ley federal piorpi",
@@ -120,9 +127,9 @@
     {
       "query": "monto máximo en efectivo para comprar una casa 2026",
       "clicks": 1,
-      "impressions": 23,
-      "ctr": 0.0435,
-      "position": 4.78
+      "impressions": 26,
+      "ctr": 0.0385,
+      "position": 5.31
     },
     {
       "query": "monto máximo para comprar un auto en efectivo 2026",
@@ -141,9 +148,9 @@
     {
       "query": "software pld",
       "clicks": 1,
-      "impressions": 123,
-      "ctr": 0.0081,
-      "position": 24.91
+      "impressions": 125,
+      "ctr": 0.008,
+      "position": 23.9
     },
     {
       "query": "software pld actividades vulnerables",
@@ -155,23 +162,23 @@
     {
       "query": "tope de depositos en efectivo 2026",
       "clicks": 1,
-      "impressions": 7,
-      "ctr": 0.1429,
-      "position": 5.86
+      "impressions": 9,
+      "ctr": 0.1111,
+      "position": 6.11
     },
     {
       "query": "tope efectivo ley antilavado 2026",
       "clicks": 1,
-      "impressions": 22,
-      "ctr": 0.0455,
-      "position": 2.86
+      "impressions": 23,
+      "ctr": 0.0435,
+      "position": 3.04
     },
     {
       "query": "(lfpiorpi)",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 8.22
+      "position": 7.7
     },
     {
       "query": "1 millon de pesos",
@@ -223,6 +230,13 @@
       "position": 4
     },
     {
+      "query": "21/12/1983",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
       "query": "233",
       "clicks": 0,
       "impressions": 1,
@@ -249,6 +263,13 @@
       "impressions": 1,
       "ctr": 0,
       "position": 2
+    },
+    {
+      "query": "500 mil",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
     },
     {
       "query": "55 2017",
@@ -335,6 +356,13 @@
       "position": 18.33
     },
     {
+      "query": "alternativas?",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
       "query": "ambas",
       "clicks": 0,
       "impressions": 1,
@@ -379,9 +407,9 @@
     {
       "query": "antilavado",
       "clicks": 0,
-      "impressions": 216,
+      "impressions": 232,
       "ctr": 0,
-      "position": 4.41
+      "position": 4.55
     },
     {
       "query": "antilavado de dinero",
@@ -449,9 +477,9 @@
     {
       "query": "armoraml",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 19,
       "ctr": 0,
-      "position": 21.52
+      "position": 20.47
     },
     {
       "query": "arrendamiento de bienes inmuebles",
@@ -498,9 +526,9 @@
     {
       "query": "art 32 lfpiorpi",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 22,
       "ctr": 0,
-      "position": 6.67
+      "position": 6.45
     },
     {
       "query": "art 55 bis tupi",
@@ -589,9 +617,9 @@
     {
       "query": "articulo 32 lfpiorpi",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 24,
       "ctr": 0,
-      "position": 5.68
+      "position": 5.63
     },
     {
       "query": "articulo 55 lfpiorpi",
@@ -643,6 +671,13 @@
       "position": 3.13
     },
     {
+      "query": "artuai",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 1
+    },
+    {
       "query": "artuar",
       "clicks": 0,
       "impressions": 1,
@@ -666,9 +701,9 @@
     {
       "query": "artui",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 59.5
+      "position": 55
     },
     {
       "query": "artur ai",
@@ -678,18 +713,11 @@
       "position": 3.5
     },
     {
-      "query": "artur ia",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 17
-    },
-    {
       "query": "arturo ai",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 70
+      "position": 38
     },
     {
       "query": "artus",
@@ -825,11 +853,18 @@
       "position": 9
     },
     {
+      "query": "aviso de actividades vulnerables sat",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 53
+    },
+    {
       "query": "aviso en ceros ley antilavado",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 3,
       "ctr": 0,
-      "position": 35.8
+      "position": 38.33
     },
     {
       "query": "aviso lavado de dinero",
@@ -869,16 +904,16 @@
     {
       "query": "avisos ley antilavado",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 13.5
+      "position": 12.67
     },
     {
       "query": "avisos ley antilavado 2026",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 11
+      "position": 10
     },
     {
       "query": "avisos pld",
@@ -1016,16 +1051,16 @@
     {
       "query": "como se llama la ley antilavado",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 14,
       "ctr": 0,
-      "position": 8.58
+      "position": 8.57
     },
     {
       "query": "como se llama la ley de lavado de dinero",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6
+      "position": 6.5
     },
     {
       "query": "comparación de soluciones de software de detección de fraude para el gobierno.",
@@ -1068,6 +1103,13 @@
       "impressions": 1,
       "ctr": 0,
       "position": 2
+    },
+    {
+      "query": "compra venta de motocicletas",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
     },
     {
       "query": "compra venta de vehiculos",
@@ -1191,9 +1233,9 @@
     {
       "query": "cual es el limite de efectivo que se puede llevar",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 4.75
+      "position": 5.6
     },
     {
       "query": "cual es el limite para pagar en efectivo",
@@ -1287,6 +1329,13 @@
       "position": 5
     },
     {
+      "query": "cuanto dinero en efectivo puedo llevar encima",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
       "query": "cuanto dinero es permitido traer en efectivo en méxico",
       "clicks": 0,
       "impressions": 4,
@@ -1296,9 +1345,9 @@
     {
       "query": "cuanto dinero esta permitido traer en efectivo en mexico",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 10,
       "ctr": 0,
-      "position": 6.57
+      "position": 7.5
     },
     {
       "query": "cuanto dinero puedes traer en efectivo en mexico",
@@ -1331,9 +1380,9 @@
     {
       "query": "cuanto dinero puedo tener en efectivo en la calle",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 5.5
+      "position": 6.33
     },
     {
       "query": "cuanto dinero puedo traer en efectivo",
@@ -1345,9 +1394,9 @@
     {
       "query": "cuanto dinero puedo traer en efectivo en la calle",
       "clicks": 0,
-      "impressions": 50,
+      "impressions": 53,
       "ctr": 0,
-      "position": 7.66
+      "position": 7.79
     },
     {
       "query": "cuanto dinero puedo traer en efectivo en méxico",
@@ -1380,9 +1429,9 @@
     {
       "query": "cuanto dinero se puede traer en efectivo",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6.5
+      "position": 7.67
     },
     {
       "query": "cuanto dinero se puede traer en efectivo en méxico",
@@ -1401,16 +1450,16 @@
     {
       "query": "cuanto es el maximo de dinero en efectivo que puedes llevar",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 5,
       "ctr": 0,
-      "position": 4
+      "position": 4.6
     },
     {
       "query": "cuanto es el maximo efectivo que puedes llevar encima",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 5,
       "ctr": 0,
-      "position": 6.33
+      "position": 6.4
     },
     {
       "query": "cuanto es el maximo para pagar en efectivo",
@@ -1429,9 +1478,9 @@
     {
       "query": "cuanto es el monto maximo en efectivo para comprar una casa",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6
+      "position": 8
     },
     {
       "query": "cuanto es el pago maximo en efectivo",
@@ -1443,16 +1492,16 @@
     {
       "query": "cuanto es lo maximo de dinero que puedo traer en efectivo",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 11,
       "ctr": 0,
-      "position": 4.44
+      "position": 4.64
     },
     {
       "query": "cuanto es lo maximo de efectivo que se puede llevar",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 5
+      "position": 4.75
     },
     {
       "query": "cuanto es lo maximo de efectivo que se puede llevar en mexico",
@@ -1460,6 +1509,13 @@
       "impressions": 3,
       "ctr": 0,
       "position": 8
+    },
+    {
+      "query": "cuanto es lo maximo para pagar en efectivo",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
     },
     {
       "query": "cuanto es lo maximo que puedes traer en efectivo",
@@ -1492,23 +1548,23 @@
     {
       "query": "cuanto es lo maximo que se puede traer en efectivo",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 4.67
+      "position": 4.5
     },
     {
       "query": "cuanto esta permitido traer en efectivo",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 10
+      "position": 9.33
     },
     {
       "query": "cuanto esta permitido traer en efectivo en mexico",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 12,
       "ctr": 0,
-      "position": 4.82
+      "position": 4.75
     },
     {
       "query": "cuanto puede llevar una persona en efectivo",
@@ -1520,9 +1576,9 @@
     {
       "query": "cuanto puede traer una persona en efectivo en mexico",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 11
+      "position": 9
     },
     {
       "query": "cuanto puedes pagar en efectivo por una casa",
@@ -1530,6 +1586,13 @@
       "impressions": 4,
       "ctr": 0,
       "position": 7
+    },
+    {
+      "query": "cuanto puedo facturar como persona fisica",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     },
     {
       "query": "cuanto puedo pagar en efectivo por un carro",
@@ -1583,9 +1646,9 @@
     {
       "query": "cuanto se puede pagar en efectivo para comprar una casa",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 7.62
+      "position": 7.86
     },
     {
       "query": "cuanto se puede pagar en efectivo por una casa",
@@ -1611,9 +1674,9 @@
     {
       "query": "cuanto se puede recibir en efectivo por la venta de una casa",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 16,
       "ctr": 0,
-      "position": 6.93
+      "position": 7.44
     },
     {
       "query": "cuanto se puede recibir en efectivo por la venta de una casa 2026",
@@ -1646,9 +1709,9 @@
     {
       "query": "custodia de dinero",
       "clicks": 0,
-      "impressions": 51,
+      "impressions": 55,
       "ctr": 0,
-      "position": 3.98
+      "position": 3.82
     },
     {
       "query": "cuál es el límite",
@@ -1672,6 +1735,13 @@
       "position": 4
     },
     {
+      "query": "cuánto cuesta eso",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
       "query": "cuánto dinero en efectivo está permitido traer en méxico",
       "clicks": 0,
       "impressions": 7,
@@ -1681,16 +1751,16 @@
     {
       "query": "cuánto dinero en efectivo puedo tener en mi casa",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 4
+      "position": 5.5
     },
     {
       "query": "cuánto dinero está permitido traer en efectivo en méxico",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 4.75
+      "position": 5.17
     },
     {
       "query": "cuánto dinero puedes traer en efectivo en méxico",
@@ -1702,9 +1772,9 @@
     {
       "query": "cuánto dinero puedo portar en efectivo",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9
+      "position": 9.25
     },
     {
       "query": "cuánto dinero puedo traer en efectivo",
@@ -1722,6 +1792,13 @@
     },
     {
       "query": "de contado",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "query": "de quien depende la uif",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -1933,9 +2010,16 @@
     {
       "query": "factura en efectivo limite",
       "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "query": "facturas en efectivo monto maximo",
+      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 6
+      "position": 1
     },
     {
       "query": "familiar pep",
@@ -1947,9 +2031,9 @@
     {
       "query": "familiar pep que significa",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 5.11
+      "position": 5.1
     },
     {
       "query": "fiorpi",
@@ -1978,6 +2062,13 @@
       "impressions": 4,
       "ctr": 0,
       "position": 8.75
+    },
+    {
+      "query": "fue en efectivo",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
     },
     {
       "query": "fundamento",
@@ -2020,6 +2111,13 @@
       "impressions": 9,
       "ctr": 0,
       "position": 44.33
+    },
+    {
+      "query": "ialertu",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 27
     },
     {
       "query": "impuesto a depositos en efectivo 2026",
@@ -2071,13 +2169,6 @@
       "position": 4.5
     },
     {
-      "query": "joyeria alta gama",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
       "query": "joyería",
       "clicks": 0,
       "impressions": 1,
@@ -2087,9 +2178,9 @@
     {
       "query": "juan pablo ramirez",
       "clicks": 0,
-      "impressions": 42,
+      "impressions": 41,
       "ctr": 0,
-      "position": 9
+      "position": 8.85
     },
     {
       "query": "juan pablo ramírez",
@@ -2122,9 +2213,9 @@
     {
       "query": "la ley antilavado",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 8.5
+      "position": 9
     },
     {
       "query": "lavado",
@@ -2185,9 +2276,9 @@
     {
       "query": "ley anti lavado",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 18,
       "ctr": 0,
-      "position": 8.38
+      "position": 8.67
     },
     {
       "query": "ley anti lavado de dinero",
@@ -2199,16 +2290,23 @@
     {
       "query": "ley anti lavado de dinero 2026",
       "clicks": 0,
-      "impressions": 47,
+      "impressions": 63,
       "ctr": 0,
-      "position": 7.26
+      "position": 7.7
     },
     {
       "query": "ley antilavado 2021",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 11,
       "ctr": 0,
-      "position": 16.78
+      "position": 15.73
+    },
+    {
+      "query": "ley antilavado 2025",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
     },
     {
       "query": "ley antilavado 2026 montos",
@@ -2248,9 +2346,16 @@
     {
       "query": "ley antilavado de dinero",
       "clicks": 0,
-      "impressions": 49,
+      "impressions": 66,
       "ctr": 0,
-      "position": 10.71
+      "position": 10.41
+    },
+    {
+      "query": "ley antilavado de dinero en mexico",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
     },
     {
       "query": "ley antilavado en mexico",
@@ -2269,16 +2374,23 @@
     {
       "query": "ley antilavado mexico",
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 33,
       "ctr": 0,
-      "position": 10.66
+      "position": 8.85
+    },
+    {
+      "query": "ley antilavado portal",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7.5
     },
     {
       "query": "ley antilavado sat",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 30,
       "ctr": 0,
-      "position": 10.4
+      "position": 9.03
     },
     {
       "query": "ley antilavado vigente",
@@ -2297,9 +2409,9 @@
     {
       "query": "ley antilvado",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 13,
       "ctr": 0,
-      "position": 8.5
+      "position": 8.62
     },
     {
       "query": "ley contra el lavado de dinero 2026",
@@ -2309,11 +2421,18 @@
       "position": 1
     },
     {
+      "query": "ley de actividades vulnerables",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3.5
+    },
+    {
       "query": "ley de antilavado",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 16,
       "ctr": 0,
-      "position": 7.17
+      "position": 7.75
     },
     {
       "query": "ley de antilavado de dinero",
@@ -2325,9 +2444,9 @@
     {
       "query": "ley de antilavado de dinero 2026",
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 43,
       "ctr": 0,
-      "position": 7.08
+      "position": 7.02
     },
     {
       "query": "ley de depositos en efectivo 2026",
@@ -2346,9 +2465,9 @@
     {
       "query": "ley de lavado de dinero 2026",
       "clicks": 0,
-      "impressions": 117,
+      "impressions": 133,
       "ctr": 0,
-      "position": 7.15
+      "position": 7.49
     },
     {
       "query": "ley de manejo de efectivo",
@@ -2379,11 +2498,25 @@
       "position": 10
     },
     {
+      "query": "ley de prevencion de lavado de dinero",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 11
+    },
+    {
       "query": "ley de prevención de lavado de dinero 2026",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 14,
       "ctr": 0,
-      "position": 8.25
+      "position": 8.5
+    },
+    {
+      "query": "ley del efectivo en mexico",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     },
     {
       "query": "ley del efectivo mexico",
@@ -2407,18 +2540,25 @@
       "position": 13
     },
     {
+      "query": "ley efectivo mexico",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
       "query": "ley federal antilavado",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 19,
       "ctr": 0,
-      "position": 12.27
+      "position": 11.79
     },
     {
       "query": "ley federal antilavado de dinero",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 7
+      "position": 4
     },
     {
       "query": "ley federal de antilavado",
@@ -2430,9 +2570,9 @@
     {
       "query": "ley federal de prevención de lavado de dinero",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 3.2
+      "position": 2.83
     },
     {
       "query": "ley federal de prevención e identificación de operaciones con recursos de procedencia ilícita",
@@ -2472,9 +2612,9 @@
     {
       "query": "ley federal para la prevención e identificación de operaciones con recursos de procedencia ilícita",
       "clicks": 0,
-      "impressions": 41,
+      "impressions": 42,
       "ctr": 0,
-      "position": 5.27
+      "position": 5.36
     },
     {
       "query": "ley federal para la prevención e identificación de operaciones con recursos de procedencia ilícita (lfpiorpi)",
@@ -2482,6 +2622,13 @@
       "impressions": 9,
       "ctr": 0,
       "position": 9.33
+    },
+    {
+      "query": "ley federal para la prevención e identificación de operaciones con recursos de procedencia ilícita (lfpiorpi).",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
     },
     {
       "query": "ley federal para la prevención e identificación de operaciones con recursos de procedencia ilícita 2026",
@@ -2500,16 +2647,16 @@
     {
       "query": "ley fiorpi",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 9.43
+      "position": 9.5
     },
     {
       "query": "ley fpiorpi",
       "clicks": 0,
       "impressions": 53,
       "ctr": 0,
-      "position": 11.36
+      "position": 10.45
     },
     {
       "query": "ley lavado de dinero",
@@ -2521,9 +2668,9 @@
     {
       "query": "ley lavado de dinero 2026",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 31,
       "ctr": 0,
-      "position": 8.67
+      "position": 9.19
     },
     {
       "query": "ley lavado de dinero mexico",
@@ -2535,9 +2682,9 @@
     {
       "query": "ley lfpiorpi",
       "clicks": 0,
-      "impressions": 79,
+      "impressions": 82,
       "ctr": 0,
-      "position": 10.99
+      "position": 10.57
     },
     {
       "query": "ley lfpiorpi 2026",
@@ -2577,9 +2724,9 @@
     {
       "query": "ley piorpi",
       "clicks": 0,
-      "impressions": 288,
+      "impressions": 289,
       "ctr": 0,
-      "position": 9.1
+      "position": 9.13
     },
     {
       "query": "ley pld",
@@ -2591,9 +2738,9 @@
     {
       "query": "ley pld 2026",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 16,
       "ctr": 0,
-      "position": 9.15
+      "position": 9.44
     },
     {
       "query": "ley pld mexico",
@@ -2612,9 +2759,9 @@
     {
       "query": "ley priorpi",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 20,
       "ctr": 0,
-      "position": 8.84
+      "position": 8.9
     },
     {
       "query": "ley que tiene como objetivos que entidades no financieras identifiquen y generen avisos",
@@ -2668,16 +2815,16 @@
     {
       "query": "lfpiorp",
       "clicks": 0,
-      "impressions": 38,
+      "impressions": 37,
       "ctr": 0,
-      "position": 10.79
+      "position": 10.78
     },
     {
       "query": "lfpiorpi 2026",
       "clicks": 0,
-      "impressions": 73,
+      "impressions": 74,
       "ctr": 0,
-      "position": 12.51
+      "position": 11.39
     },
     {
       "query": "lfpiorpi actividades vulnerables",
@@ -2696,30 +2843,30 @@
     {
       "query": "lfpiorpi que es",
       "clicks": 0,
-      "impressions": 253,
+      "impressions": 262,
       "ctr": 0,
-      "position": 8.82
+      "position": 8.72
     },
     {
       "query": "lfpiorpi que significa",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 17,
       "ctr": 0,
-      "position": 9
+      "position": 8.53
     },
     {
       "query": "lfpiorpi significado",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 6.43
+      "position": 6.29
     },
     {
       "query": "lfpiorpi vigente",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 8,
       "ctr": 0,
-      "position": 8.4
+      "position": 8.88
     },
     {
       "query": "lfpiorpi)",
@@ -2766,16 +2913,16 @@
     {
       "query": "lfporpi",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 9
+      "position": 9.17
     },
     {
       "query": "lfpriopi",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 8.44
+      "position": 8.7
     },
     {
       "query": "lfpriori",
@@ -2787,9 +2934,16 @@
     {
       "query": "lfpriorpi",
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 38,
       "ctr": 0,
-      "position": 8.68
+      "position": 8.71
+    },
+    {
+      "query": "limite de compra",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
     },
     {
       "query": "limite de deposito en efectivo",
@@ -2801,16 +2955,23 @@
     {
       "query": "limite de depositos en efectivo 2026",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 5.9
+    },
+    {
+      "query": "limite de dinero en efectivo",
+      "clicks": 0,
+      "impressions": 1,
       "ctr": 0,
       "position": 6
     },
     {
       "query": "limite de efectivo",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 25,
       "ctr": 0,
-      "position": 3.75
+      "position": 3.92
     },
     {
       "query": "limite de efectivo 2026",
@@ -2836,16 +2997,16 @@
     {
       "query": "limite de efectivo ley antilavado 2026",
       "clicks": 0,
-      "impressions": 104,
+      "impressions": 111,
       "ctr": 0,
-      "position": 2.78
+      "position": 2.67
     },
     {
       "query": "limite de efectivo para comprar un auto",
       "clicks": 0,
-      "impressions": 41,
+      "impressions": 42,
       "ctr": 0,
-      "position": 5.15
+      "position": 5.45
     },
     {
       "query": "limite de efectivo para comprar una casa",
@@ -2857,23 +3018,23 @@
     {
       "query": "limite de efectivo que puedes llevar",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 7.5
+      "position": 7.71
     },
     {
       "query": "limite de pago en efectivo",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 3
+      "position": 5
     },
     {
       "query": "limite de pago en efectivo para compra de auto",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 2.5
+      "position": 2.57
     },
     {
       "query": "limite de pago en efectivo para compra de casa 2026",
@@ -2892,16 +3053,16 @@
     {
       "query": "limite de pagos en efectivo 2026",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 3.08
+      "position": 2.93
     },
     {
       "query": "limite de uso de efectivo 2026",
       "clicks": 0,
-      "impressions": 35,
+      "impressions": 37,
       "ctr": 0,
-      "position": 4.03
+      "position": 3.92
     },
     {
       "query": "limite depositos en efectivo 2026",
@@ -2920,30 +3081,30 @@
     {
       "query": "limite efectivo 2026",
       "clicks": 0,
-      "impressions": 56,
+      "impressions": 57,
       "ctr": 0,
-      "position": 3.89
+      "position": 3.84
     },
     {
       "query": "limite efectivo 2026 inmuebles",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 16,
       "ctr": 0,
       "position": 4
     },
     {
       "query": "limite efectivo ley antilavado",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 18,
       "ctr": 0,
-      "position": 5.44
+      "position": 5.39
     },
     {
       "query": "limite en efectivo 2026",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 22,
       "ctr": 0,
-      "position": 3.9
+      "position": 4.05
     },
     {
       "query": "limite operaciones en efectivo",
@@ -2976,23 +3137,30 @@
     {
       "query": "limite para depositos en efectivo 2026",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 20,
       "ctr": 0,
-      "position": 5.75
+      "position": 6
+    },
+    {
+      "query": "limite para pagar en efectivo",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
     },
     {
       "query": "limite para pago en efectivo 2026",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 3.33
+      "position": 3.5
     },
     {
       "query": "limite para pagos en efectivo 2026",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 4.13
+      "position": 3.78
     },
     {
       "query": "limite plati numerar 2026",
@@ -3004,9 +3172,9 @@
     {
       "query": "limite uso de efectivo 2026",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 27,
       "ctr": 0,
-      "position": 3.76
+      "position": 3.56
     },
     {
       "query": "limites de efectivo ley antilavado",
@@ -3123,9 +3291,9 @@
     {
       "query": "lpiorpi",
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 35,
       "ctr": 0,
-      "position": 8.58
+      "position": 8.57
     },
     {
       "query": "lpriorpi",
@@ -3200,9 +3368,9 @@
     {
       "query": "maximo de pago en efectivo 2026",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 3.5
+      "position": 3.4
     },
     {
       "query": "maximo efectivo compra auto",
@@ -3228,7 +3396,7 @@
     {
       "query": "maximo en efectivo para comprar una casa",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
       "position": 10
     },
@@ -3249,23 +3417,23 @@
     {
       "query": "mejor software pld",
       "clicks": 0,
-      "impressions": 63,
+      "impressions": 58,
       "ctr": 0,
-      "position": 21.71
+      "position": 17.69
     },
     {
       "query": "mejor software pld en mexico",
       "clicks": 0,
-      "impressions": 61,
+      "impressions": 54,
       "ctr": 0,
-      "position": 28.07
+      "position": 26.43
     },
     {
       "query": "mejores software pld",
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 28,
       "ctr": 0,
-      "position": 15.97
+      "position": 15.86
     },
     {
       "query": "mexico",
@@ -3291,9 +3459,9 @@
     {
       "query": "monto de depositos en efectivo 2026",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6
+      "position": 7.67
     },
     {
       "query": "monto efectivo ley antilavado 2026",
@@ -3305,9 +3473,9 @@
     {
       "query": "monto en efectivo ley antilavado 2026",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 28,
       "ctr": 0,
-      "position": 3.44
+      "position": 3.18
     },
     {
       "query": "monto limite para depositos en efectivo 2026",
@@ -3331,6 +3499,13 @@
       "position": 7.6
     },
     {
+      "query": "monto maximo de pago en efectivo",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
       "query": "monto maximo efectivo compra inmueble 2026",
       "clicks": 0,
       "impressions": 13,
@@ -3347,9 +3522,9 @@
     {
       "query": "monto maximo en efectivo para comprar una casa",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 8.92
+      "position": 9.07
     },
     {
       "query": "monto maximo pago en efectivo 2026",
@@ -3370,7 +3545,7 @@
       "clicks": 0,
       "impressions": 11,
       "ctr": 0,
-      "position": 3.36
+      "position": 3.09
     },
     {
       "query": "monto máximo",
@@ -3382,9 +3557,9 @@
     {
       "query": "monto máximo para depósitos en efectivo 2026",
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 32,
       "ctr": 0,
-      "position": 7.07
+      "position": 7.41
     },
     {
       "query": "monto permitido en efectivo 2026",
@@ -3426,7 +3601,7 @@
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 31.67
+      "position": 17.33
     },
     {
       "query": "nueva ley antilavado 2026",
@@ -3466,16 +3641,23 @@
     {
       "query": "pago en efectivo compra de inmuebles 2026",
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 23,
       "ctr": 0,
-      "position": 5.23
+      "position": 5.39
     },
     {
       "query": "pago en efectivo ley antilavado",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 7
+      "position": 8
+    },
+    {
+      "query": "pago maximo en efectivo",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     },
     {
       "query": "pago maximo en efectivo para una casa",
@@ -3634,9 +3816,9 @@
     {
       "query": "personas expuestas políticamente pep",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 9.88
+      "position": 15.56
     },
     {
       "query": "personas politicamente expuestas",
@@ -3669,9 +3851,9 @@
     {
       "query": "piorpi 2026",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 16,
       "ctr": 0,
-      "position": 9.6
+      "position": 10
     },
     {
       "query": "piorpi ley",
@@ -3697,16 +3879,16 @@
     {
       "query": "plataforma de cálculo de riesgos",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 48
+      "position": 37.33
     },
     {
       "query": "pld",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 22,
       "ctr": 0,
-      "position": 11.29
+      "position": 11.09
     },
     {
       "query": "pld actividades vulnerables",
@@ -3735,6 +3917,13 @@
       "impressions": 3,
       "ctr": 0,
       "position": 59.67
+    },
+    {
+      "query": "pld compliance",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 37
     },
     {
       "query": "pld curso",
@@ -3802,9 +3991,9 @@
     {
       "query": "pld software",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 6
+      "position": 5.75
     },
     {
       "query": "pld umbrales",
@@ -3851,9 +4040,9 @@
     {
       "query": "portal antilavado",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 9,
       "ctr": 0,
-      "position": 23.27
+      "position": 18
     },
     {
       "query": "portal antilavado sat",
@@ -3907,9 +4096,9 @@
     {
       "query": "portal ley antilavado 2026",
       "clicks": 0,
-      "impressions": 56,
+      "impressions": 85,
       "ctr": 0,
-      "position": 6.07
+      "position": 5.75
     },
     {
       "query": "portal lfpiorpi",
@@ -3921,9 +4110,9 @@
     {
       "query": "portal pld",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 4,
       "ctr": 0,
-      "position": 26.33
+      "position": 34.5
     },
     {
       "query": "portal prevención de lavado de dinero",
@@ -3947,6 +4136,13 @@
       "position": 34
     },
     {
+      "query": "presentar ley antilavado",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10
+    },
+    {
       "query": "prevencion de lavado de dinero",
       "clicks": 0,
       "impressions": 2,
@@ -3959,6 +4155,13 @@
       "impressions": 1,
       "ctr": 0,
       "position": 10
+    },
+    {
+      "query": "priorpi",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     },
     {
       "query": "prohibicion de efectivo",
@@ -3984,9 +4187,9 @@
     {
       "query": "propietario real y beneficiario controlador",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 5
+      "position": 6.33
     },
     {
       "query": "proveedor software",
@@ -4019,9 +4222,9 @@
     {
       "query": "que artu",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 3
+      "position": 3.6
     },
     {
       "query": "que dice el artículo 55",
@@ -4047,16 +4250,16 @@
     {
       "query": "que es la ley antilavado",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 11,
       "ctr": 0,
-      "position": 5.44
+      "position": 5.45
     },
     {
       "query": "que es la ley antilavado de dinero",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 10.33
+      "position": 10.25
     },
     {
       "query": "que es la ley piorpi",
@@ -4096,16 +4299,16 @@
     {
       "query": "que es lfpiorpi",
       "clicks": 0,
-      "impressions": 67,
+      "impressions": 71,
       "ctr": 0,
       "position": 7.82
     },
     {
       "query": "que es lfpiorpi en mexico",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 9.22
+      "position": 9.4
     },
     {
       "query": "que es persona expuesta políticamente (pep)",
@@ -4166,9 +4369,9 @@
     {
       "query": "que significa lfpiorpi",
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 33,
       "ctr": 0,
-      "position": 9.2
+      "position": 9.27
     },
     {
       "query": "que significa lpb",
@@ -4213,6 +4416,13 @@
       "position": 10
     },
     {
+      "query": "rebasaste el monto de pago sin contacto",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 10.67
+    },
+    {
       "query": "reembolso prorrateado",
       "clicks": 0,
       "impressions": 2,
@@ -4222,9 +4432,9 @@
     {
       "query": "reforma ley antilavado mexico",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 23.2
+      "position": 23.29
     },
     {
       "query": "reforma pagos digitales",
@@ -4243,23 +4453,23 @@
     {
       "query": "reglamento de la ley antilavado",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 28,
       "ctr": 0,
-      "position": 24.63
+      "position": 23.93
     },
     {
       "query": "reglamento de la lfpiorpi",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 19
+      "position": 16.33
     },
     {
       "query": "reglamento ley antilavado",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 16.5
+      "position": 16.8
     },
     {
       "query": "reglamento lfpiorpi",
@@ -4278,9 +4488,9 @@
     {
       "query": "reglas de caracter general ley antilavado",
       "clicks": 0,
-      "impressions": 38,
+      "impressions": 39,
       "ctr": 0,
-      "position": 48.84
+      "position": 47.9
     },
     {
       "query": "reglas de caracter general lfpiorpi",
@@ -4341,30 +4551,30 @@
     {
       "query": "restriccion de efectivo ley antilavado",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 24,
       "ctr": 0,
-      "position": 5.39
+      "position": 5.54
     },
     {
       "query": "restriccion de uso de efectivo 2026",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 13,
       "ctr": 0,
-      "position": 5.09
+      "position": 4.77
     },
     {
       "query": "restriccion uso de efectivo 2026",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 5
+      "position": 4.64
     },
     {
       "query": "restricción de uso de efectivo y metales 2026",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 4.13
+      "position": 3.89
     },
     {
       "query": "rlfpiorpi",
@@ -4404,9 +4614,16 @@
     {
       "query": "sat ley antilavado",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 6.4
+      "position": 6.36
+    },
+    {
+      "query": "se puede abonar a un credito automotirz o hipotecario en efectivo en mexico",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     },
     {
       "query": "se puede comprar un auto de contado",
@@ -4504,28 +4721,28 @@
       "clicks": 0,
       "impressions": 55,
       "ctr": 0,
-      "position": 17.91
+      "position": 17.98
     },
     {
       "query": "sistema automatizado pld",
       "clicks": 0,
-      "impressions": 179,
+      "impressions": 190,
       "ctr": 0,
-      "position": 22.95
+      "position": 22.45
     },
     {
       "query": "sistema de pld",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 30
+      "position": 27.17
     },
     {
       "query": "sistema pld",
       "clicks": 0,
-      "impressions": 46,
+      "impressions": 44,
       "ctr": 0,
-      "position": 15.17
+      "position": 13.57
     },
     {
       "query": "site:inegi.org.mx uma 2026 117.31 valor diario",
@@ -4537,9 +4754,9 @@
     {
       "query": "soft para pld",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 18,
       "ctr": 0,
-      "position": 27.47
+      "position": 26.22
     },
     {
       "query": "software antifraude",
@@ -4553,7 +4770,14 @@
       "clicks": 0,
       "impressions": 38,
       "ctr": 0,
-      "position": 20.08
+      "position": 20.29
+    },
+    {
+      "query": "software antilavado de dinero",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 17
     },
     {
       "query": "software antilavado méxico",
@@ -4565,9 +4789,9 @@
     {
       "query": "software automatizado pld",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 26,
       "ctr": 0,
-      "position": 29.78
+      "position": 27.69
     },
     {
       "query": "software de cobranza para inmobiliarias en méxico",
@@ -4586,9 +4810,9 @@
     {
       "query": "software de prevencion de lavado de dinero",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 35.75
+      "position": 38.33
     },
     {
       "query": "software de prevención de lavado de dinero",
@@ -4607,9 +4831,9 @@
     {
       "query": "software para pld",
       "clicks": 0,
-      "impressions": 44,
+      "impressions": 49,
       "ctr": 0,
-      "position": 34.48
+      "position": 31.78
     },
     {
       "query": "software para sofom",
@@ -4623,7 +4847,7 @@
       "clicks": 0,
       "impressions": 11,
       "ctr": 0,
-      "position": 18.27
+      "position": 18.09
     },
     {
       "query": "software para sofomes",
@@ -4649,16 +4873,16 @@
     {
       "query": "software pld para actividades vulnerables",
       "clicks": 0,
-      "impressions": 46,
+      "impressions": 42,
       "ctr": 0,
-      "position": 24.72
+      "position": 23.67
     },
     {
       "query": "software pld para entidades financieras",
       "clicks": 0,
       "impressions": 28,
       "ctr": 0,
-      "position": 28.21
+      "position": 27.96
     },
     {
       "query": "software pld para sofomes",
@@ -4677,9 +4901,9 @@
     {
       "query": "solucion integral de pld",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 14,
       "ctr": 0,
-      "position": 35.56
+      "position": 25.57
     },
     {
       "query": "soy el comprador",
@@ -4705,9 +4929,9 @@
     {
       "query": "sppld",
       "clicks": 0,
-      "impressions": 630,
+      "impressions": 658,
       "ctr": 0,
-      "position": 9.91
+      "position": 9.85
     },
     {
       "query": "sppld que es",
@@ -4719,16 +4943,16 @@
     {
       "query": "sppld sat",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 23
+      "position": 12.5
     },
     {
       "query": "spppld",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 9
+      "position": 9.25
     },
     {
       "query": "sspld",
@@ -4789,9 +5013,9 @@
     {
       "query": "tope de efectivo 2026",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 23,
       "ctr": 0,
-      "position": 4.05
+      "position": 4
     },
     {
       "query": "tope de efectivo 2026 inmuebles",
@@ -4803,9 +5027,9 @@
     {
       "query": "tope de pago en efectivo 2026",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 3.89
+      "position": 3.75
     },
     {
       "query": "tope de pagos en efectivo 2026",
@@ -4817,16 +5041,16 @@
     {
       "query": "tope depositos en efectivo 2026",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
       "position": 7
     },
     {
       "query": "tope efectivo ley antilavado 2026 inmuebles",
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 32,
       "ctr": 0,
-      "position": 2.65
+      "position": 2.59
     },
     {
       "query": "tope pago en efectivo 2026",
@@ -4859,9 +5083,9 @@
     {
       "query": "uif",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 7,
       "ctr": 0,
-      "position": 2.75
+      "position": 2.71
     },
     {
       "query": "uif mexico",
@@ -4880,7 +5104,7 @@
     {
       "query": "uif que es",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 12,
       "ctr": 0,
       "position": 2
     },
@@ -4908,9 +5132,9 @@
     {
       "query": "umbral 2026 ley antilavado",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 32
+      "position": 21.5
     },
     {
       "query": "umbral antilavado 2026",
@@ -4922,9 +5146,9 @@
     {
       "query": "umbral arrendamiento ley antilavado 2026",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 14,
       "ctr": 0,
-      "position": 6.64
+      "position": 6.93
     },
     {
       "query": "umbral de arrendamiento 2026",
@@ -4936,30 +5160,30 @@
     {
       "query": "umbral de aviso ley antilavado 2026",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 32,
       "ctr": 0,
-      "position": 9.91
+      "position": 9.25
     },
     {
       "query": "umbral de aviso ley antilavado 2026 arrendamiento",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 6,
       "ctr": 0,
-      "position": 5
+      "position": 5.83
     },
     {
       "query": "umbral de efectivo 2026",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 6.5
+      "position": 6
     },
     {
       "query": "umbral de identificacion ley antilavado 2026",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 10,
       "ctr": 0,
-      "position": 10.5
+      "position": 9.9
     },
     {
       "query": "umbral efectivo 2026",
@@ -4978,16 +5202,16 @@
     {
       "query": "umbral lavado de dinero 2026",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 8,
       "ctr": 0,
-      "position": 7
+      "position": 8.13
     },
     {
       "query": "umbral ley antilavado 2026",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 11
+      "position": 10.33
     },
     {
       "query": "umbral pago en efectivo inmuebles",
@@ -5020,9 +5244,9 @@
     {
       "query": "umbrales de aviso ley antilavado 2026",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 10.2
+      "position": 10
     },
     {
       "query": "umbrales de identificación y aviso 2026",
@@ -5048,9 +5272,9 @@
     {
       "query": "umbrales ley antilavado 2026",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 21,
       "ctr": 0,
-      "position": 10.56
+      "position": 10.43
     },
     {
       "query": "umbrales pld",
@@ -5074,18 +5298,25 @@
       "position": 3
     },
     {
+      "query": "una compra",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
       "query": "uso de efectivo 2026",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 3.33
+      "position": 4.14
     },
     {
       "query": "uso de efectivo en compraventa de inmuebles 2026",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 13,
       "ctr": 0,
-      "position": 5.58
+      "position": 5.23
     },
     {
       "query": "uso de efectivo en mexico 2026",
@@ -5097,9 +5328,9 @@
     {
       "query": "uso de efectivo ley antilavado",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 5,
       "ctr": 0,
-      "position": 4.33
+      "position": 6.6
     },
     {
       "query": "vale efectivo tabla de pagos",
@@ -5177,6 +5408,13 @@
       "impressions": 2,
       "ctr": 0,
       "position": 3.5
+    },
+    {
+      "query": "venta de vehiculos",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     },
     {
       "query": "visitas de verificacion lfpiorpi",
@@ -5337,7 +5575,7 @@
       "clicks": 0,
       "impressions": 22,
       "ctr": 0,
-      "position": 27.45
+      "position": 26.55
     },
     {
       "query": "¿dónde puedo conseguir una evaluación y mitigación continua del riesgo de terceros para contratistas?",
@@ -5359,6 +5597,13 @@
       "impressions": 3,
       "ctr": 0,
       "position": 1.33
+    },
+    {
+      "query": "¿por qué tantas desarrolladoras inmobiliarias en latam incumplen los plazos legalmente vinculantes de respuesta a garantías y reclamaciones post-entrega por no contar con flujos de trabajo automatizados y trazables?",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
     },
     {
       "query": "¿puedo encontrar una plataforma confiable que le permita a un responsable nacional de cumplimiento simplificar los procesos en varias sedes en méxico?",
@@ -5434,185 +5679,192 @@
   "top_pages": [
     {
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
-      "clicks": 97,
-      "impressions": 10940,
-      "ctr": 0.0089,
-      "position": 3.93
+      "clicks": 101,
+      "impressions": 11688,
+      "ctr": 0.0086,
+      "position": 3.97
     },
     {
       "page": "https://artu.ai/",
-      "clicks": 63,
-      "impressions": 1608,
-      "ctr": 0.0392,
-      "position": 6.01
+      "clicks": 62,
+      "impressions": 1615,
+      "ctr": 0.0384,
+      "position": 5.97
     },
     {
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 30,
-      "impressions": 9796,
-      "ctr": 0.0031,
-      "position": 8.19
+      "impressions": 10704,
+      "ctr": 0.0028,
+      "position": 8.2
     },
     {
       "page": "https://artu.ai/software/",
       "clicks": 24,
-      "impressions": 1118,
-      "ctr": 0.0215,
-      "position": 9.03
+      "impressions": 1134,
+      "ctr": 0.0212,
+      "position": 9.06
+    },
+    {
+      "page": "https://artu.ai/articles/peps-(personas-politicamente-expuestas)-en-mexico-quien-es-pep-que-pasa-con-familiares-y-relacionados-y-cuando-aplicar-debida-diligencia-reforzada/",
+      "clicks": 8,
+      "impressions": 1195,
+      "ctr": 0.0067,
+      "position": 6.08
     },
     {
       "page": "https://artu.ai/nosotros/",
-      "clicks": 7,
-      "impressions": 429,
-      "ctr": 0.0163,
-      "position": 3.22
+      "clicks": 6,
+      "impressions": 422,
+      "ctr": 0.0142,
+      "position": 3.24
     },
     {
       "page": "https://artu.ai/articles/auditorias-internas-compliance-pld-actividades-vulnerables/",
       "clicks": 5,
-      "impressions": 157,
-      "ctr": 0.0318,
-      "position": 9.39
+      "impressions": 156,
+      "ctr": 0.0321,
+      "position": 9.49
     },
     {
-      "page": "https://artu.ai/articles/peps-(personas-politicamente-expuestas)-en-mexico-quien-es-pep-que-pasa-con-familiares-y-relacionados-y-cuando-aplicar-debida-diligencia-reforzada/",
-      "clicks": 5,
-      "impressions": 1118,
-      "ctr": 0.0045,
-      "position": 6.15
+      "page": "https://artu.ai/articles/no-has-cumplido-lfpiorpi-que-hacer-regularizacion-articulo-55/",
+      "clicks": 4,
+      "impressions": 144,
+      "ctr": 0.0278,
+      "position": 5.9
     },
     {
       "page": "https://artu.ai/aliados/",
       "clicks": 3,
-      "impressions": 153,
-      "ctr": 0.0196,
-      "position": 9.3
+      "impressions": 150,
+      "ctr": 0.02,
+      "position": 9.58
+    },
+    {
+      "page": "https://artu.ai/articles/articulo-55-lfpiorpi-2025-la-segunda-oportunidad-que-puede-salvarte-de-multas-si-actuas-antes-del-primer-golpe/",
+      "clicks": 3,
+      "impressions": 88,
+      "ctr": 0.0341,
+      "position": 6.88
     },
     {
       "page": "https://artu.ai/articles/avisos-24-horas-operaciones-sospechosas-como-presentarlos/",
       "clicks": 3,
-      "impressions": 247,
-      "ctr": 0.0121,
-      "position": 10.71
+      "impressions": 245,
+      "ctr": 0.0122,
+      "position": 10.91
     },
     {
       "page": "https://artu.ai/articles/informe-en-ceros-avisos-al-sat-y-sppld-la-trampa-operativa-que-rompe-tu-compliance-pld-(y-como-blindarla-con-software-pld)/",
       "clicks": 3,
-      "impressions": 214,
-      "ctr": 0.014,
-      "position": 7.25
-    },
-    {
-      "page": "https://artu.ai/articles/no-has-cumplido-lfpiorpi-que-hacer-regularizacion-articulo-55/",
-      "clicks": 3,
-      "impressions": 129,
-      "ctr": 0.0233,
-      "position": 6
+      "impressions": 226,
+      "ctr": 0.0133,
+      "position": 7.22
     },
     {
       "page": "https://artu.ai/pld-inmobiliarias/",
       "clicks": 3,
-      "impressions": 164,
-      "ctr": 0.0183,
-      "position": 6.49
-    },
-    {
-      "page": "https://artu.ai/articles/articulo-55-lfpiorpi-2025-la-segunda-oportunidad-que-puede-salvarte-de-multas-si-actuas-antes-del-primer-golpe/",
-      "clicks": 2,
-      "impressions": 80,
-      "ctr": 0.025,
-      "position": 7.36
+      "impressions": 171,
+      "ctr": 0.0175,
+      "position": 6.51
     },
     {
       "page": "https://artu.ai/articles/lista-de-personas-bloqueadas-(uif)-y-avisos-en-24-horas-guia-practica-de-compliance-pld-y-software-pld-en-mexico-(2026)/",
       "clicks": 2,
-      "impressions": 168,
-      "ctr": 0.0119,
-      "position": 12.05
+      "impressions": 177,
+      "ctr": 0.0113,
+      "position": 11.76
     },
     {
       "page": "https://artu.ai/articles/software-pld-actividades-vulnerables-que-hay-en-el-mercado/",
       "clicks": 2,
-      "impressions": 395,
-      "ctr": 0.0051,
-      "position": 19.08
+      "impressions": 406,
+      "ctr": 0.0049,
+      "position": 19.76
     },
     {
       "page": "https://artu.ai/avisos-sppld/",
       "clicks": 2,
-      "impressions": 758,
-      "ctr": 0.0026,
-      "position": 10.47
+      "impressions": 792,
+      "ctr": 0.0025,
+      "position": 10.38
     },
     {
       "page": "https://artu.ai/sistema-automatizado-pld/",
       "clicks": 2,
-      "impressions": 407,
-      "ctr": 0.0049,
-      "position": 6.59
+      "impressions": 420,
+      "ctr": 0.0048,
+      "position": 6.71
     },
     {
       "page": "https://artu.ai/software-pld-para-actividades-vulnerables/",
       "clicks": 2,
-      "impressions": 65,
-      "ctr": 0.0308,
-      "position": 8.29
+      "impressions": 95,
+      "ctr": 0.0211,
+      "position": 7.99
     },
     {
       "page": "https://artu.ai/articles/activos-virtuales-y-cumplimiento-en-mexico-la-nueva-actividad-vulnerable-(lfpiorpi-2025)-que-obliga-a-blindar-tu-compliance-pld-con-software-pld/",
       "clicks": 1,
-      "impressions": 41,
-      "ctr": 0.0244,
-      "position": 6.73
+      "impressions": 38,
+      "ctr": 0.0263,
+      "position": 6.89
     },
     {
       "page": "https://artu.ai/articles/alta-padron-sat-actividades-vulnerables-guia-paso-a-paso/",
       "clicks": 1,
-      "impressions": 106,
-      "ctr": 0.0094,
-      "position": 7.68
+      "impressions": 112,
+      "ctr": 0.0089,
+      "position": 7.67
     },
     {
       "page": "https://artu.ai/articles/beneficiario-controlador-y-dueno-beneficiario-en-mexico-el-dueno-real-que-tu-compliance-pld-no-puede-ignorar-(kyc-software-lfpiorpi)/",
       "clicks": 1,
-      "impressions": 239,
-      "ctr": 0.0042,
-      "position": 8.07
+      "impressions": 242,
+      "ctr": 0.0041,
+      "position": 8.03
     },
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-arrendamiento-uso-goce-inmuebles/",
       "clicks": 1,
-      "impressions": 55,
-      "ctr": 0.0182,
-      "position": 16.51
+      "impressions": 50,
+      "ctr": 0.02,
+      "position": 14.38
     },
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-fe-publica-notarios-corredores/",
       "clicks": 1,
-      "impressions": 19,
-      "ctr": 0.0526,
-      "position": 6.89
+      "impressions": 20,
+      "ctr": 0.05,
+      "position": 6.9
     },
     {
       "page": "https://artu.ai/articles/manual-de-politicas-internas-pld-en-mexico-la-pieza-que-convierte-tu-compliance-en-un-sistema-real-(y-no-en-un-archivo-olvidado)/",
       "clicks": 1,
-      "impressions": 48,
-      "ctr": 0.0208,
-      "position": 8.52
+      "impressions": 47,
+      "ctr": 0.0213,
+      "position": 8.6
+    },
+    {
+      "page": "https://artu.ai/articulos/",
+      "clicks": 1,
+      "impressions": 500,
+      "ctr": 0.002,
+      "position": 10.47
     },
     {
       "page": "https://artu.ai/autores/juan-pablo-ramirez/",
       "clicks": 1,
-      "impressions": 127,
-      "ctr": 0.0079,
-      "position": 7.69
+      "impressions": 125,
+      "ctr": 0.008,
+      "position": 7.6
     },
     {
       "page": "https://artu.ai/curso/",
       "clicks": 1,
-      "impressions": 63,
-      "ctr": 0.0159,
-      "position": 8.4
+      "impressions": 67,
+      "ctr": 0.0149,
+      "position": 8.34
     },
     {
       "page": "https://artu.ai/diagnostico-av/",
@@ -5624,51 +5876,58 @@
     {
       "page": "https://artu.ai/pld-activos-virtuales/",
       "clicks": 1,
-      "impressions": 144,
-      "ctr": 0.0069,
-      "position": 5.88
+      "impressions": 125,
+      "ctr": 0.008,
+      "position": 4.42
+    },
+    {
+      "page": "https://artu.ai/pld-arrendadoras/",
+      "clicks": 1,
+      "impressions": 359,
+      "ctr": 0.0028,
+      "position": 5.26
     },
     {
       "page": "https://artu.ai/pricing/",
       "clicks": 1,
-      "impressions": 157,
-      "ctr": 0.0064,
-      "position": 10.45
+      "impressions": 166,
+      "ctr": 0.006,
+      "position": 9.49
     },
     {
       "page": "https://artu.ai/aliados/conviertete-en-aliado/",
       "clicks": 0,
-      "impressions": 105,
+      "impressions": 93,
       "ctr": 0,
-      "position": 4.78
+      "position": 5.15
     },
     {
       "page": "https://artu.ai/arco/",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 21,
       "ctr": 0,
-      "position": 14
+      "position": 12.81
     },
     {
       "page": "https://artu.ai/articles/acuerdo-115-2026-reglas-caracter-general-lfpiorpi/",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 24,
       "ctr": 0,
-      "position": 2.64
+      "position": 2.71
     },
     {
       "page": "https://artu.ai/articles/analisis-de-riesgo-y-debida-diligencia-(due-diligence)-en-compliance-pld-como-cumplir-lfpiorpi-con-un-enfoque-basado-en-riesgos/",
       "clicks": 0,
-      "impressions": 40,
+      "impressions": 41,
       "ctr": 0,
-      "position": 21.82
+      "position": 21.39
     },
     {
       "page": "https://artu.ai/articles/aprobacion-de-la-reforma-lfpiorpi-2025-umbrales-reducidos-y-nuevas-obligaciones-de-monitoreo-para-actividades-vulnerables/",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 21,
       "ctr": 0,
-      "position": 29.35
+      "position": 28.19
     },
     {
       "page": "https://artu.ai/articles/articulo-22-de-la-ley-antilavado-por-que-reportar-al-sat-uif-no-viola-el-secreto-profesional-ni-la-confidencialidad/",
@@ -5680,30 +5939,30 @@
     {
       "page": "https://artu.ai/articles/articulo-69-b-facturacion-falsa-y-compliance-pld-como-blindar-tu-kyc-con-un-software-pld-(lfpiorpi)/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 13,
       "ctr": 0,
-      "position": 1.67
+      "position": 2.23
     },
     {
       "page": "https://artu.ai/articles/artu-claude-chatgpt-conector-mcp-pld/",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 17,
       "ctr": 0,
-      "position": 14.73
+      "position": 13.12
     },
     {
       "page": "https://artu.ai/articles/auditoria-interna-vs-externa-pld-cuando-aplica-cada-una/",
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 31,
       "ctr": 0,
-      "position": 6.1
+      "position": 6.23
     },
     {
       "page": "https://artu.ai/articles/automatizar-la-ley-antilavado-en-mexico-guia-2025-paso-a-paso/",
       "clicks": 0,
-      "impressions": 39,
+      "impressions": 36,
       "ctr": 0,
-      "position": 10.72
+      "position": 11.11
     },
     {
       "page": "https://artu.ai/articles/capacitacion-anual-y-auditoria-interna-en-compliance-pld-(lfpiorpi-2025)-como-convertir-cursos-sueltos-en-evidencia-auditable-con-software-pld/",
@@ -5722,30 +5981,30 @@
     {
       "page": "https://artu.ai/articles/compliance-pld-aml-en-mexico-screening-de-listas-negras-pep-y-sanciones-con-software-pld-(kyc-y-monitoreo-continuo)/",
       "clicks": 0,
-      "impressions": 169,
+      "impressions": 171,
       "ctr": 0,
-      "position": 10.09
+      "position": 10.02
     },
     {
       "page": "https://artu.ai/articles/compliance-pld-ft-en-criptomonedas-y-criptonegocios-en-mexico-del-on-chain-al-expediente-listo-para-auditoria-(travel-rule-vasp-kyc-y-monitoreo)/",
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 33,
       "ctr": 0,
-      "position": 23.26
+      "position": 24.09
     },
     {
       "page": "https://artu.ai/articles/compliance-pld-proteccion-de-datos-en-mexico-como-blindar-tu-kyc-y-tu-software-pld-sin-frenar-el-negocio-(lfpdppp-lfpiorpi)/",
       "clicks": 0,
       "impressions": 39,
       "ctr": 0,
-      "position": 10.62
+      "position": 11.92
     },
     {
       "page": "https://artu.ai/articles/cumplimiento-pld-en-mexico-2025-guia-definitiva-paso-a-paso/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 7.5
+      "position": 7.17
     },
     {
       "page": "https://artu.ai/articles/de-5-a-10-anos-resguardo-de-evidencia-y-expediente-digital-auditable-en-compliance-pld-(lfpiorpi-2025)-y-como-lograrlo-con-software-pld/",
@@ -5778,9 +6037,9 @@
     {
       "page": "https://artu.ai/articles/forbes-x-artu/",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 15,
       "ctr": 0,
-      "position": 4.13
+      "position": 3.93
     },
     {
       "page": "https://artu.ai/articles/fraccionamiento-de-operaciones-en-mexico-el-riesgo-silencioso-que-puede-romper-tu-compliance-pld-(y-por-que-un-software-pld-ya-no-es-opcional)/",
@@ -5792,23 +6051,23 @@
     {
       "page": "https://artu.ai/articles/gestion-de-terceros-en-compliance-pld-como-blindar-tu-kyc-cuando-hay-intermediarios-comisionistas-y-proveedores-(lfpiorpi-software-pld)/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 12.67
+      "position": 7.14
     },
     {
       "page": "https://artu.ai/articles/guia-basica-que-es-la-ley-antilavado-y-cuales-son-mis-obligaciones/",
       "clicks": 0,
-      "impressions": 229,
+      "impressions": 211,
       "ctr": 0,
-      "position": 31.52
+      "position": 30.79
     },
     {
       "page": "https://artu.ai/articles/guia-por-que-tu-inmobiliaria-necesita-un-software-pld-(cumplimiento-lfpiorpi)-en-mexico/",
       "clicks": 0,
-      "impressions": 44,
+      "impressions": 45,
       "ctr": 0,
-      "position": 20
+      "position": 19.69
     },
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-blindaje-vehiculos-inmuebles/",
@@ -5820,9 +6079,9 @@
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-cheques-de-viajero/",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 17,
       "ctr": 0,
-      "position": 23.53
+      "position": 23.06
     },
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-construccion-desarrollo-intermediacion-inmobiliaria/",
@@ -5834,9 +6093,9 @@
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-donativos-asociaciones-sin-fines-de-lucro/",
       "clicks": 0,
-      "impressions": 112,
+      "impressions": 106,
       "ctr": 0,
-      "position": 29.97
+      "position": 28.15
     },
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-juegos-con-apuesta-concursos-sorteos/",
@@ -5855,16 +6114,16 @@
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-obras-de-arte/",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 19,
       "ctr": 0,
-      "position": 18.7
+      "position": 18.58
     },
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-prestamos-mutuos-creditos-no-bancarios/",
       "clicks": 0,
       "impressions": 87,
       "ctr": 0,
-      "position": 23.38
+      "position": 23.47
     },
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-recepcion-recursos-desarrollo-inmobiliario/",
@@ -5876,44 +6135,44 @@
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-servicios-comercio-exterior-agentes-aduanales/",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 22,
       "ctr": 0,
-      "position": 14
+      "position": 14.41
     },
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-servicios-profesionales-independientes/",
       "clicks": 0,
-      "impressions": 67,
+      "impressions": 63,
       "ctr": 0,
-      "position": 19.1
+      "position": 17.86
     },
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-tarjetas-servicios-credito-prepagadas/",
       "clicks": 0,
-      "impressions": 34,
+      "impressions": 33,
       "ctr": 0,
-      "position": 52.09
+      "position": 50.97
     },
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-traslado-custodia-dinero-valores/",
       "clicks": 0,
-      "impressions": 182,
+      "impressions": 191,
       "ctr": 0,
-      "position": 10.92
+      "position": 10.87
     },
     {
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-vehiculos-aereos-maritimos-terrestres/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 7.67
+      "position": 7.14
     },
     {
       "page": "https://artu.ai/articles/ia-en-software-pld-y-compliance-lfpiorpi-kyc-matriz-de-riesgo-umbrales-en-uma-y-avisos-al-sat-(sppld)/",
       "clicks": 0,
-      "impressions": 26,
+      "impressions": 27,
       "ctr": 0,
-      "position": 15.27
+      "position": 15.11
     },
     {
       "page": "https://artu.ai/articles/jeeves-automatizo-su-cumplimiento-de-lfpiorpi-con-artu/",
@@ -5939,44 +6198,44 @@
     {
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#giros",
       "clicks": 0,
-      "impressions": 76,
+      "impressions": 92,
       "ctr": 0,
-      "position": 4.71
+      "position": 4.85
     },
     {
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#multa",
       "clicks": 0,
-      "impressions": 104,
+      "impressions": 127,
       "ctr": 0,
-      "position": 4.42
+      "position": 4.51
     },
     {
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#parte-efectivo",
       "clicks": 0,
-      "impressions": 135,
+      "impressions": 170,
       "ctr": 0,
-      "position": 4.61
+      "position": 4.77
     },
     {
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#que-prohibe",
       "clicks": 0,
-      "impressions": 76,
+      "impressions": 94,
       "ctr": 0,
-      "position": 4.71
+      "position": 4.93
     },
     {
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#reforma",
       "clicks": 0,
-      "impressions": 78,
+      "impressions": 95,
       "ctr": 0,
-      "position": 4.71
+      "position": 4.87
     },
     {
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#tabla",
       "clicks": 0,
-      "impressions": 165,
+      "impressions": 208,
       "ctr": 0,
-      "position": 4.44
+      "position": 4.6
     },
     {
       "page": "https://artu.ai/articles/lo-mas-destacado-de-2025/",
@@ -5995,9 +6254,9 @@
     {
       "page": "https://artu.ai/articles/no-has-cumplido-lfpiorpi-que-hacer-regularizacion-articulo-55",
       "clicks": 0,
-      "impressions": 76,
+      "impressions": 75,
       "ctr": 0,
-      "position": 5.82
+      "position": 5.88
     },
     {
       "page": "https://artu.ai/articles/no-has-cumplido-lfpiorpi-que-hacer-regularizacion-articulo-55/#articulo-55",
@@ -6044,9 +6303,9 @@
     {
       "page": "https://artu.ai/articles/operadores-autorizados-en-el-sppld-el-punto-ciego-que-puede-romper-tu-compliance-pld-(y-como-cerrarlo-con-software-pld)/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9
+      "position": 9.5
     },
     {
       "page": "https://artu.ai/articles/outsourcing-de-kyc-y-compliance-pld-en-mexico-como-subcontratar-(sin-subcontratar-tu-responsabilidad)-con-software-pld-y-lfpiorpi/",
@@ -6058,9 +6317,9 @@
     {
       "page": "https://artu.ai/articles/personas-politicamente-expuestas-identificacion-seguimiento-reforzado/",
       "clicks": 0,
-      "impressions": 114,
+      "impressions": 122,
       "ctr": 0,
-      "position": 8.94
+      "position": 9.15
     },
     {
       "page": "https://artu.ai/articles/platanus-x-artu/",
@@ -6086,9 +6345,9 @@
     {
       "page": "https://artu.ai/articles/pld-en-construccion-en-mexico-como-cumplir-por-sector-(guia-practica-2026)/",
       "clicks": 0,
-      "impressions": 62,
+      "impressions": 71,
       "ctr": 0,
-      "position": 8.79
+      "position": 8.52
     },
     {
       "page": "https://artu.ai/articles/reglas-caracter-general-lfpiorpi-2026/",
@@ -6098,11 +6357,18 @@
       "position": 6.75
     },
     {
+      "page": "https://artu.ai/articles/simplificada-ley-lfpiorpi-despues-de-reforma/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
       "page": "https://artu.ai/articles/software-pld-en-ventas-de-automoviles-en-mexico-por-que-es-indispensable-para-cumplir-lfpiorpi-kyc-umbrales-uma-y-avisos-sppld/",
       "clicks": 0,
-      "impressions": 77,
+      "impressions": 75,
       "ctr": 0,
-      "position": 7.03
+      "position": 8.15
     },
     {
       "page": "https://artu.ai/articles/tendencias-de-compliance-en-mexico-para-2025-cinco-cambios-que-no-puedes-ignorar/",
@@ -6121,9 +6387,9 @@
     {
       "page": "https://artu.ai/articles/top-5-compliance-officers-mexico-abril-2026/",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 13,
       "ctr": 0,
-      "position": 4.9
+      "position": 4.77
     },
     {
       "page": "https://artu.ai/articles/transformar-compliance-en-una-ventaja-competitiva/",
@@ -6142,23 +6408,16 @@
     {
       "page": "https://artu.ai/articles/un-mexico-donde-la-etica-y-la-innovacion-prosperen/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 4.67
+      "position": 10
     },
     {
       "page": "https://artu.ai/articles/visitas-de-verificacion-del-sat-el-dia-que-tu-compliance-se-vuelve-examen-(y-como-pasar-con-10)/",
       "clicks": 0,
-      "impressions": 51,
+      "impressions": 56,
       "ctr": 0,
-      "position": 14.24
-    },
-    {
-      "page": "https://artu.ai/articulos/",
-      "clicks": 0,
-      "impressions": 483,
-      "ctr": 0,
-      "position": 10.51
+      "position": 13.13
     },
     {
       "page": "https://artu.ai/aviso-de-privacidad",
@@ -6170,65 +6429,65 @@
     {
       "page": "https://artu.ai/calculadora-de-riesgo/",
       "clicks": 0,
-      "impressions": 247,
+      "impressions": 252,
       "ctr": 0,
-      "position": 3.45
+      "position": 3.42
     },
     {
       "page": "https://artu.ai/casos-de-exito/",
       "clicks": 0,
-      "impressions": 162,
+      "impressions": 160,
       "ctr": 0,
-      "position": 3.8
+      "position": 3.82
     },
     {
       "page": "https://artu.ai/lfpiorpi/#actividades",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 33,
       "ctr": 0,
-      "position": 9.87
+      "position": 10
     },
     {
       "page": "https://artu.ai/lfpiorpi/#estructura",
       "clicks": 0,
-      "impressions": 77,
+      "impressions": 113,
       "ctr": 0,
-      "position": 10.16
+      "position": 10.22
     },
     {
       "page": "https://artu.ai/lfpiorpi/#historia",
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 33,
       "ctr": 0,
-      "position": 9.86
+      "position": 10.03
     },
     {
       "page": "https://artu.ai/lfpiorpi/#obligaciones",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 33,
       "ctr": 0,
-      "position": 9.87
+      "position": 10
     },
     {
       "page": "https://artu.ai/lfpiorpi/#que-es",
       "clicks": 0,
-      "impressions": 76,
+      "impressions": 111,
       "ctr": 0,
-      "position": 10.16
+      "position": 10.22
     },
     {
       "page": "https://artu.ai/lfpiorpi/#reforma-2025",
       "clicks": 0,
-      "impressions": 76,
+      "impressions": 112,
       "ctr": 0,
-      "position": 10.16
+      "position": 10.22
     },
     {
       "page": "https://artu.ai/lfpiorpi/#umbrales",
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 32,
       "ctr": 0,
-      "position": 9.86
+      "position": 10
     },
     {
       "page": "https://artu.ai/nominar-compliance-officer/",
@@ -6238,25 +6497,18 @@
       "position": 8.5
     },
     {
-      "page": "https://artu.ai/pld-arrendadoras/",
-      "clicks": 0,
-      "impressions": 328,
-      "ctr": 0,
-      "position": 4.98
-    },
-    {
       "page": "https://artu.ai/pld-desarrolladoras/",
       "clicks": 0,
-      "impressions": 172,
+      "impressions": 180,
       "ctr": 0,
-      "position": 3.09
+      "position": 3.37
     },
     {
       "page": "https://artu.ai/pld-sofomes/",
       "clicks": 0,
-      "impressions": 167,
+      "impressions": 168,
       "ctr": 0,
-      "position": 12.77
+      "position": 11.89
     },
     {
       "page": "https://artu.ai/politicas-de-devolucion/",
@@ -6276,38 +6528,38 @@
   "countries": [
     {
       "country": "mex",
-      "clicks": 249,
-      "impressions": 27397,
-      "ctr": 0.0091,
-      "position": 6.95
+      "clicks": 258,
+      "impressions": 29302,
+      "ctr": 0.0088,
+      "position": 6.87
     },
     {
       "country": "chl",
       "clicks": 5,
       "impressions": 128,
       "ctr": 0.0391,
-      "position": 7.45
+      "position": 7.51
     },
     {
       "country": "arg",
       "clicks": 3,
-      "impressions": 226,
-      "ctr": 0.0133,
+      "impressions": 231,
+      "ctr": 0.013,
       "position": 11.54
     },
     {
       "country": "col",
       "clicks": 2,
-      "impressions": 179,
-      "ctr": 0.0112,
-      "position": 9.28
+      "impressions": 183,
+      "ctr": 0.0109,
+      "position": 9.07
     },
     {
       "country": "esp",
       "clicks": 1,
-      "impressions": 326,
-      "ctr": 0.0031,
-      "position": 6.74
+      "impressions": 332,
+      "ctr": 0.003,
+      "position": 6.69
     },
     {
       "country": "gbr",
@@ -6326,44 +6578,44 @@
     {
       "country": "mar",
       "clicks": 1,
-      "impressions": 18,
-      "ctr": 0.0556,
-      "position": 33.94
+      "impressions": 19,
+      "ctr": 0.0526,
+      "position": 32.21
     },
     {
       "country": "nic",
       "clicks": 1,
-      "impressions": 17,
-      "ctr": 0.0588,
-      "position": 6.24
+      "impressions": 18,
+      "ctr": 0.0556,
+      "position": 5.94
     },
     {
       "country": "pri",
       "clicks": 1,
-      "impressions": 11,
-      "ctr": 0.0909,
-      "position": 8.91
+      "impressions": 8,
+      "ctr": 0.125,
+      "position": 10.88
     },
     {
       "country": "ury",
       "clicks": 1,
-      "impressions": 24,
-      "ctr": 0.0417,
-      "position": 9.38
+      "impressions": 26,
+      "ctr": 0.0385,
+      "position": 9.27
     },
     {
       "country": "usa",
       "clicks": 1,
-      "impressions": 650,
+      "impressions": 660,
       "ctr": 0.0015,
-      "position": 8.9
+      "position": 8.83
     },
     {
       "country": "ven",
       "clicks": 1,
-      "impressions": 67,
-      "ctr": 0.0149,
-      "position": 7.01
+      "impressions": 65,
+      "ctr": 0.0154,
+      "position": 8.35
     },
     {
       "country": "alb",
@@ -6424,9 +6676,9 @@
     {
       "country": "bgd",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 18.62
+      "position": 19
     },
     {
       "country": "bgr",
@@ -6459,16 +6711,16 @@
     {
       "country": "bol",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 20,
       "ctr": 0,
-      "position": 7.81
+      "position": 8.1
     },
     {
       "country": "bra",
       "clicks": 0,
-      "impressions": 90,
+      "impressions": 91,
       "ctr": 0,
-      "position": 20.56
+      "position": 20.44
     },
     {
       "country": "btn",
@@ -6487,9 +6739,9 @@
     {
       "country": "can",
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 33,
       "ctr": 0,
-      "position": 15.07
+      "position": 14.3
     },
     {
       "country": "che",
@@ -6538,12 +6790,12 @@
       "clicks": 0,
       "impressions": 34,
       "ctr": 0,
-      "position": 4.97
+      "position": 5.09
     },
     {
       "country": "cub",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
       "position": 1
     },
@@ -6564,9 +6816,9 @@
     {
       "country": "deu",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 28,
       "ctr": 0,
-      "position": 11.12
+      "position": 10.43
     },
     {
       "country": "dnk",
@@ -6592,9 +6844,9 @@
     {
       "country": "ecu",
       "clicks": 0,
-      "impressions": 64,
+      "impressions": 66,
       "ctr": 0,
-      "position": 8.67
+      "position": 8.45
     },
     {
       "country": "egy",
@@ -6629,7 +6881,7 @@
       "clicks": 0,
       "impressions": 27,
       "ctr": 0,
-      "position": 10.11
+      "position": 9.67
     },
     {
       "country": "fro",
@@ -6641,9 +6893,9 @@
     {
       "country": "gab",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 9
+      "position": 8
     },
     {
       "country": "grc",
@@ -6655,9 +6907,9 @@
     {
       "country": "gtm",
       "clicks": 0,
-      "impressions": 56,
+      "impressions": 53,
       "ctr": 0,
-      "position": 4.7
+      "position": 4.55
     },
     {
       "country": "hnd",
@@ -6692,7 +6944,7 @@
       "clicks": 0,
       "impressions": 24,
       "ctr": 0,
-      "position": 19
+      "position": 19.17
     },
     {
       "country": "irl",
@@ -6725,9 +6977,16 @@
     {
       "country": "ita",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 20,
       "ctr": 0,
-      "position": 12.84
+      "position": 12.75
+    },
+    {
+      "country": "jam",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9
     },
     {
       "country": "jor",
@@ -6739,9 +6998,9 @@
     {
       "country": "jpn",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 10,
       "ctr": 0,
-      "position": 8.13
+      "position": 7
     },
     {
       "country": "kaz",
@@ -6872,9 +7131,9 @@
     {
       "country": "nor",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 2.33
+      "position": 3.5
     },
     {
       "country": "npl",
@@ -6900,23 +7159,23 @@
     {
       "country": "pak",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 16
+      "position": 13.5
     },
     {
       "country": "pan",
       "clicks": 0,
       "impressions": 15,
       "ctr": 0,
-      "position": 8.53
+      "position": 8.47
     },
     {
       "country": "per",
       "clicks": 0,
-      "impressions": 221,
+      "impressions": 228,
       "ctr": 0,
-      "position": 5.68
+      "position": 5.71
     },
     {
       "country": "phl",
@@ -6963,49 +7222,35 @@
     {
       "country": "rus",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 33,
       "ctr": 0,
-      "position": 25.21
-    },
-    {
-      "country": "rwa",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
+      "position": 18.55
     }
   ],
   "devices": [
     {
       "device": "DESKTOP",
-      "clicks": 180,
-      "impressions": 19202,
-      "ctr": 0.0094,
-      "position": 7.62
+      "clicks": 187,
+      "impressions": 20594,
+      "ctr": 0.0091,
+      "position": 7.48
     },
     {
       "device": "MOBILE",
-      "clicks": 87,
-      "impressions": 10832,
-      "ctr": 0.008,
-      "position": 6.6
+      "clicks": 89,
+      "impressions": 11400,
+      "ctr": 0.0078,
+      "position": 6.58
     },
     {
       "device": "TABLET",
       "clicks": 1,
-      "impressions": 123,
-      "ctr": 0.0081,
-      "position": 6.04
+      "impressions": 129,
+      "ctr": 0.0078,
+      "position": 6.18
     }
   ],
   "by_date": [
-    {
-      "date": "2026-11-21",
-      "clicks": 3,
-      "impressions": 276,
-      "ctr": 0.0109,
-      "position": 13.22
-    },
     {
       "date": "2026-11-22",
       "clicks": 0,
@@ -7180,95 +7425,102 @@
       "impressions": 2253,
       "ctr": 0.008,
       "position": 5.93
+    },
+    {
+      "date": "2026-12-17",
+      "clicks": 12,
+      "impressions": 2242,
+      "ctr": 0.0054,
+      "position": 6.68
     }
   ],
   "query_pages": [
     {
       "query": "artu",
       "page": "https://artu.ai/",
-      "clicks": 37,
-      "impressions": 1156,
-      "ctr": 0.032,
-      "position": 4.25
+      "clicks": 36,
+      "impressions": 1153,
+      "ctr": 0.0312,
+      "position": 4.27
     },
     {
       "query": "artu ai",
       "page": "https://artu.ai/",
       "clicks": 10,
-      "impressions": 19,
-      "ctr": 0.5263,
-      "position": 9.11
-    },
-    {
-      "query": "artu",
-      "page": "https://artu.ai/nosotros/",
-      "clicks": 5,
-      "impressions": 332,
-      "ctr": 0.0151,
-      "position": 2.05
+      "impressions": 18,
+      "ctr": 0.5556,
+      "position": 9.56
     },
     {
       "query": "monto máximo para pagar en efectivo ley antilavado 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
-      "clicks": 5,
-      "impressions": 196,
-      "ctr": 0.0255,
-      "position": 2.94
+      "clicks": 6,
+      "impressions": 202,
+      "ctr": 0.0297,
+      "position": 2.83
+    },
+    {
+      "query": "artu",
+      "page": "https://artu.ai/nosotros/",
+      "clicks": 4,
+      "impressions": 326,
+      "ctr": 0.0123,
+      "position": 2.05
     },
     {
       "query": "lfpiorpi",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 4,
-      "impressions": 2362,
+      "impressions": 2403,
       "ctr": 0.0017,
-      "position": 9.06
+      "position": 9.05
     },
     {
       "query": "artu",
       "page": "https://artu.ai/software/",
       "clicks": 3,
-      "impressions": 290,
-      "ctr": 0.0103,
-      "position": 2.03
+      "impressions": 288,
+      "ctr": 0.0104,
+      "position": 2.02
     },
     {
       "query": "ley antilavado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 2,
-      "impressions": 1157,
-      "ctr": 0.0017,
-      "position": 8.36
+      "impressions": 1384,
+      "ctr": 0.0014,
+      "position": 8.51
     },
     {
       "query": "ley antilavado 2026",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 2,
-      "impressions": 534,
-      "ctr": 0.0037,
-      "position": 9.31
+      "impressions": 637,
+      "ctr": 0.0031,
+      "position": 9.34
     },
     {
       "query": "art 32 ley antilavado",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 1,
-      "impressions": 14,
-      "ctr": 0.0714,
-      "position": 5.5
+      "impressions": 13,
+      "ctr": 0.0769,
+      "position": 5.38
     },
     {
       "query": "artu",
       "page": "https://artu.ai/pricing/",
       "clicks": 1,
-      "impressions": 101,
-      "ctr": 0.0099,
-      "position": 10.72
+      "impressions": 103,
+      "ctr": 0.0097,
+      "position": 9.53
     },
     {
       "query": "artu ai",
       "page": "https://artu.ai/nosotros/",
       "clicks": 1,
-      "impressions": 12,
-      "ctr": 0.0833,
+      "impressions": 11,
+      "ctr": 0.0909,
       "position": 1
     },
     {
@@ -7291,9 +7543,17 @@
       "query": "cuanto es el maximo de efectivo que puedes llevar encima",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 1,
-      "impressions": 3,
-      "ctr": 0.3333,
-      "position": 4.33
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 4.25
+    },
+    {
+      "query": "es de un año",
+      "page": "https://artu.ai/articles/peps-(personas-politicamente-expuestas)-en-mexico-quien-es-pep-que-pasa-con-familiares-y-relacionados-y-cuando-aplicar-debida-diligencia-reforzada/",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 5
     },
     {
       "query": "la mas actual",
@@ -7307,17 +7567,17 @@
       "query": "ley antilavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 1,
-      "impressions": 32,
-      "ctr": 0.0313,
-      "position": 10.41
+      "impressions": 39,
+      "ctr": 0.0256,
+      "position": 10.33
     },
     {
       "query": "ley federal de prevencion e identificacion de operaciones con recursos ilicitos 2026",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 1,
-      "impressions": 4,
-      "ctr": 0.25,
-      "position": 10.5
+      "impressions": 5,
+      "ctr": 0.2,
+      "position": 10.6
     },
     {
       "query": "ley federal piorpi",
@@ -7339,9 +7599,9 @@
       "query": "monto máximo en efectivo para comprar una casa 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 1,
-      "impressions": 23,
-      "ctr": 0.0435,
-      "position": 4.78
+      "impressions": 26,
+      "ctr": 0.0385,
+      "position": 5.31
     },
     {
       "query": "monto máximo para comprar un auto en efectivo 2026",
@@ -7363,9 +7623,9 @@
       "query": "software pld",
       "page": "https://artu.ai/software/",
       "clicks": 1,
-      "impressions": 76,
-      "ctr": 0.0132,
-      "position": 21.07
+      "impressions": 79,
+      "ctr": 0.0127,
+      "position": 20.75
     },
     {
       "query": "software pld actividades vulnerables",
@@ -7373,31 +7633,31 @@
       "clicks": 1,
       "impressions": 34,
       "ctr": 0.0294,
-      "position": 11.71
+      "position": 11.74
     },
     {
       "query": "tope de depositos en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 1,
-      "impressions": 7,
-      "ctr": 0.1429,
-      "position": 5.86
+      "impressions": 9,
+      "ctr": 0.1111,
+      "position": 6.11
     },
     {
       "query": "tope efectivo ley antilavado 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 1,
-      "impressions": 22,
-      "ctr": 0.0455,
-      "position": 2.86
+      "impressions": 23,
+      "ctr": 0.0435,
+      "position": 3.04
     },
     {
       "query": "(lfpiorpi)",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 8.22
+      "position": 7.7
     },
     {
       "query": "1 millon de pesos",
@@ -7456,6 +7716,14 @@
       "position": 4
     },
     {
+      "query": "21/12/1983",
+      "page": "https://artu.ai/articles/peps-(personas-politicamente-expuestas)-en-mexico-quien-es-pep-que-pasa-con-familiares-y-relacionados-y-cuando-aplicar-debida-diligencia-reforzada/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
       "query": "233",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
@@ -7486,6 +7754,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 2
+    },
+    {
+      "query": "500 mil",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
     },
     {
       "query": "55 2017",
@@ -7600,6 +7876,14 @@
       "position": 18.33
     },
     {
+      "query": "alternativas?",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
       "query": "ambas",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
@@ -7667,9 +7951,9 @@
       "query": "antilavado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 213,
+      "impressions": 229,
       "ctr": 0,
-      "position": 4.02
+      "position": 4.19
     },
     {
       "query": "antilavado de dinero",
@@ -7779,7 +8063,7 @@
       "query": "armoraml",
       "page": "https://artu.ai/articles/software-pld-actividades-vulnerables-que-hay-en-el-mercado/",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 15,
       "ctr": 0,
       "position": 15.13
     },
@@ -7787,9 +8071,9 @@
       "query": "armoraml",
       "page": "https://artu.ai/software/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 42
+      "position": 40.5
     },
     {
       "query": "arrendamiento de bienes inmuebles",
@@ -7851,9 +8135,9 @@
       "query": "art 32 lfpiorpi",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 22,
       "ctr": 0,
-      "position": 6.67
+      "position": 6.45
     },
     {
       "query": "art 55 bis tupi",
@@ -7955,9 +8239,9 @@
       "query": "articulo 32 lfpiorpi",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 24,
       "ctr": 0,
-      "position": 5.68
+      "position": 5.63
     },
     {
       "query": "articulo 55 lfpiorpi",
@@ -8003,25 +8287,25 @@
       "query": "artu",
       "page": "https://artu.ai/aliados/",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 13,
       "ctr": 0,
-      "position": 2.15
+      "position": 2.23
     },
     {
       "query": "artu",
       "page": "https://artu.ai/aliados/conviertete-en-aliado/",
       "clicks": 0,
-      "impressions": 86,
+      "impressions": 75,
       "ctr": 0,
-      "position": 3.07
+      "position": 3.23
     },
     {
       "query": "artu",
       "page": "https://artu.ai/arco/",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 16,
       "ctr": 0,
-      "position": 7.36
+      "position": 6.63
     },
     {
       "query": "artu",
@@ -8057,19 +8341,11 @@
     },
     {
       "query": "artu",
-      "page": "https://artu.ai/articles/un-mexico-donde-la-etica-y-la-innovacion-prosperen/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 2
-    },
-    {
-      "query": "artu",
       "page": "https://artu.ai/articulos/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 11,
       "ctr": 0,
-      "position": 2.08
+      "position": 2.09
     },
     {
       "query": "artu",
@@ -8077,7 +8353,7 @@
       "clicks": 0,
       "impressions": 15,
       "ctr": 0,
-      "position": 5.47
+      "position": 4.93
     },
     {
       "query": "artu",
@@ -8091,17 +8367,17 @@
       "query": "artu",
       "page": "https://artu.ai/calculadora-de-riesgo/",
       "clicks": 0,
-      "impressions": 192,
+      "impressions": 198,
       "ctr": 0,
-      "position": 2.48
+      "position": 2.45
     },
     {
       "query": "artu",
       "page": "https://artu.ai/casos-de-exito/",
       "clicks": 0,
-      "impressions": 116,
+      "impressions": 114,
       "ctr": 0,
-      "position": 3.52
+      "position": 3.54
     },
     {
       "query": "artu",
@@ -8115,15 +8391,15 @@
       "query": "artu",
       "page": "https://artu.ai/pld-activos-virtuales/",
       "clicks": 0,
-      "impressions": 92,
+      "impressions": 78,
       "ctr": 0,
-      "position": 2.12
+      "position": 2.14
     },
     {
       "query": "artu",
       "page": "https://artu.ai/pld-arrendadoras/",
       "clicks": 0,
-      "impressions": 123,
+      "impressions": 115,
       "ctr": 0,
       "position": 2.05
     },
@@ -8131,7 +8407,7 @@
       "query": "artu",
       "page": "https://artu.ai/pld-desarrolladoras/",
       "clicks": 0,
-      "impressions": 121,
+      "impressions": 114,
       "ctr": 0,
       "position": 2.02
     },
@@ -8139,7 +8415,7 @@
       "query": "artu",
       "page": "https://artu.ai/pld-inmobiliarias/",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 17,
       "ctr": 0,
       "position": 2.06
     },
@@ -8171,7 +8447,7 @@
       "query": "artu ai",
       "page": "https://artu.ai/aliados/conviertete-en-aliado/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
       "position": 1
     },
@@ -8203,9 +8479,9 @@
       "query": "artu ai",
       "page": "https://artu.ai/autores/juan-pablo-ramirez/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 2.67
+      "position": 2.2
     },
     {
       "query": "artu ai",
@@ -8336,6 +8612,22 @@
       "position": 2
     },
     {
+      "query": "artuai",
+      "page": "https://artu.ai/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "query": "artuai",
+      "page": "https://artu.ai/pricing/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
       "query": "artuar",
       "page": "https://artu.ai/",
       "clicks": 0,
@@ -8376,6 +8668,14 @@
       "position": 59.5
     },
     {
+      "query": "artui",
+      "page": "https://artu.ai/pricing/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
       "query": "artur ai",
       "page": "https://artu.ai/",
       "clicks": 0,
@@ -8384,20 +8684,12 @@
       "position": 3.5
     },
     {
-      "query": "artur ia",
-      "page": "https://artu.ai/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 17
-    },
-    {
       "query": "arturo ai",
       "page": "https://artu.ai/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 70
+      "position": 38
     },
     {
       "query": "artus",
@@ -8592,20 +8884,20 @@
       "position": 9
     },
     {
+      "query": "aviso de actividades vulnerables sat",
+      "page": "https://artu.ai/articles/avisos-24-horas-operaciones-sospechosas-como-presentarlos/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 53
+    },
+    {
       "query": "aviso en ceros ley antilavado",
       "page": "https://artu.ai/articles/avisos-24-horas-operaciones-sospechosas-como-presentarlos/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 61
-    },
-    {
-      "query": "aviso en ceros ley antilavado",
-      "page": "https://artu.ai/articles/guia-basica-que-es-la-ley-antilavado-y-cuales-son-mis-obligaciones/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 32
     },
     {
       "query": "aviso en ceros ley antilavado",
@@ -8683,17 +8975,17 @@
       "query": "avisos ley antilavado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 9
+      "position": 10
     },
     {
       "query": "avisos ley antilavado 2026",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 11
+      "position": 10
     },
     {
       "query": "avisos pld",
@@ -8915,17 +9207,17 @@
       "query": "como se llama la ley antilavado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 14,
       "ctr": 0,
-      "position": 8.58
+      "position": 8.57
     },
     {
       "query": "como se llama la ley de lavado de dinero",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6
+      "position": 6.5
     },
     {
       "query": "comparación de soluciones de software de detección de fraude para el gobierno.",
@@ -8974,6 +9266,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 2
+    },
+    {
+      "query": "compra venta de motocicletas",
+      "page": "https://artu.ai/lfpiorpi/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
     },
     {
       "query": "compra venta de vehiculos",
@@ -9139,9 +9439,9 @@
       "query": "cual es el limite de efectivo que se puede llevar",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 4.75
+      "position": 5.6
     },
     {
       "query": "cual es el limite para pagar en efectivo",
@@ -9248,6 +9548,14 @@
       "position": 5
     },
     {
+      "query": "cuanto dinero en efectivo puedo llevar encima",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
       "query": "cuanto dinero es permitido traer en efectivo en méxico",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
@@ -9259,9 +9567,9 @@
       "query": "cuanto dinero esta permitido traer en efectivo en mexico",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 10,
       "ctr": 0,
-      "position": 6.57
+      "position": 7.5
     },
     {
       "query": "cuanto dinero puedes traer en efectivo en mexico",
@@ -9299,9 +9607,9 @@
       "query": "cuanto dinero puedo tener en efectivo en la calle",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 5.5
+      "position": 6.33
     },
     {
       "query": "cuanto dinero puedo traer en efectivo",
@@ -9315,9 +9623,9 @@
       "query": "cuanto dinero puedo traer en efectivo en la calle",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 50,
+      "impressions": 53,
       "ctr": 0,
-      "position": 7.66
+      "position": 7.79
     },
     {
       "query": "cuanto dinero puedo traer en efectivo en méxico",
@@ -9355,9 +9663,9 @@
       "query": "cuanto dinero se puede traer en efectivo",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6.5
+      "position": 7.67
     },
     {
       "query": "cuanto dinero se puede traer en efectivo en méxico",
@@ -9379,7 +9687,55 @@
       "query": "cuanto es el maximo de dinero en efectivo que puedes llevar",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 4.6
+    },
+    {
+      "query": "cuanto es el maximo de efectivo que puedes llevar encima",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#giros",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "query": "cuanto es el maximo de efectivo que puedes llevar encima",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#multa",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "query": "cuanto es el maximo de efectivo que puedes llevar encima",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#parte-efectivo",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "query": "cuanto es el maximo de efectivo que puedes llevar encima",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#que-prohibe",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "query": "cuanto es el maximo de efectivo que puedes llevar encima",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#reforma",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "query": "cuanto es el maximo de efectivo que puedes llevar encima",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#tabla",
+      "clicks": 0,
+      "impressions": 1,
       "ctr": 0,
       "position": 4
     },
@@ -9387,9 +9743,9 @@
       "query": "cuanto es el maximo efectivo que puedes llevar encima",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 5,
       "ctr": 0,
-      "position": 6.33
+      "position": 6.4
     },
     {
       "query": "cuanto es el maximo para pagar en efectivo",
@@ -9411,9 +9767,9 @@
       "query": "cuanto es el monto maximo en efectivo para comprar una casa",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6
+      "position": 8
     },
     {
       "query": "cuanto es el pago maximo en efectivo",
@@ -9427,17 +9783,17 @@
       "query": "cuanto es lo maximo de dinero que puedo traer en efectivo",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 11,
       "ctr": 0,
-      "position": 4.44
+      "position": 4.64
     },
     {
       "query": "cuanto es lo maximo de efectivo que se puede llevar",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 5
+      "position": 4.75
     },
     {
       "query": "cuanto es lo maximo de efectivo que se puede llevar en mexico",
@@ -9446,6 +9802,14 @@
       "impressions": 3,
       "ctr": 0,
       "position": 8
+    },
+    {
+      "query": "cuanto es lo maximo para pagar en efectivo",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
     },
     {
       "query": "cuanto es lo maximo que puedes traer en efectivo",
@@ -9483,25 +9847,25 @@
       "query": "cuanto es lo maximo que se puede traer en efectivo",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 4.67
+      "position": 4.5
     },
     {
       "query": "cuanto esta permitido traer en efectivo",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 10
+      "position": 9.33
     },
     {
       "query": "cuanto esta permitido traer en efectivo en mexico",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 12,
       "ctr": 0,
-      "position": 4.82
+      "position": 4.75
     },
     {
       "query": "cuanto puede llevar una persona en efectivo",
@@ -9515,9 +9879,9 @@
       "query": "cuanto puede traer una persona en efectivo en mexico",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 11
+      "position": 9
     },
     {
       "query": "cuanto puedes pagar en efectivo por una casa",
@@ -9526,6 +9890,14 @@
       "impressions": 4,
       "ctr": 0,
       "position": 7
+    },
+    {
+      "query": "cuanto puedo facturar como persona fisica",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     },
     {
       "query": "cuanto puedo pagar en efectivo por un carro",
@@ -9587,9 +9959,9 @@
       "query": "cuanto se puede pagar en efectivo para comprar una casa",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 7.62
+      "position": 7.86
     },
     {
       "query": "cuanto se puede pagar en efectivo por una casa",
@@ -9619,9 +9991,9 @@
       "query": "cuanto se puede recibir en efectivo por la venta de una casa",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 16,
       "ctr": 0,
-      "position": 6.93
+      "position": 7.44
     },
     {
       "query": "cuanto se puede recibir en efectivo por la venta de una casa 2026",
@@ -9659,9 +10031,9 @@
       "query": "custodia de dinero",
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-traslado-custodia-dinero-valores/",
       "clicks": 0,
-      "impressions": 51,
+      "impressions": 55,
       "ctr": 0,
-      "position": 3.98
+      "position": 3.82
     },
     {
       "query": "cuál es el límite",
@@ -9688,6 +10060,38 @@
       "position": 4
     },
     {
+      "query": "cuánto cuesta eso",
+      "page": "https://artu.ai/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "query": "cuánto cuesta eso",
+      "page": "https://artu.ai/curso/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "query": "cuánto cuesta eso",
+      "page": "https://artu.ai/pricing/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "query": "cuánto cuesta eso",
+      "page": "https://artu.ai/software/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
       "query": "cuánto dinero en efectivo está permitido traer en méxico",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
@@ -9699,17 +10103,17 @@
       "query": "cuánto dinero en efectivo puedo tener en mi casa",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 4
+      "position": 5.5
     },
     {
       "query": "cuánto dinero está permitido traer en efectivo en méxico",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 4.75
+      "position": 5.17
     },
     {
       "query": "cuánto dinero puedes traer en efectivo en méxico",
@@ -9723,9 +10127,9 @@
       "query": "cuánto dinero puedo portar en efectivo",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 9
+      "position": 9.25
     },
     {
       "query": "cuánto dinero puedo traer en efectivo",
@@ -9746,6 +10150,14 @@
     {
       "query": "de contado",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "query": "de quien depende la uif",
+      "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -9987,9 +10399,17 @@
       "query": "factura en efectivo limite",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "query": "facturas en efectivo monto maximo",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 6
+      "position": 1
     },
     {
       "query": "familiar pep",
@@ -10003,9 +10423,9 @@
       "query": "familiar pep que significa",
       "page": "https://artu.ai/articles/peps-(personas-politicamente-expuestas)-en-mexico-quien-es-pep-que-pasa-con-familiares-y-relacionados-y-cuando-aplicar-debida-diligencia-reforzada/",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 5.11
+      "position": 5.1
     },
     {
       "query": "fiorpi",
@@ -10038,6 +10458,14 @@
       "impressions": 4,
       "ctr": 0,
       "position": 8.75
+    },
+    {
+      "query": "fue en efectivo",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
     },
     {
       "query": "fundamento",
@@ -10144,6 +10572,14 @@
       "position": 26
     },
     {
+      "query": "ialertu",
+      "page": "https://artu.ai/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 27
+    },
+    {
       "query": "impuesto a depositos en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
@@ -10216,22 +10652,6 @@
       "position": 6
     },
     {
-      "query": "joyeria alta gama",
-      "page": "https://artu.ai/software-pld-para-actividades-vulnerables/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "joyeria alta gama",
-      "page": "https://artu.ai/software/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 12
-    },
-    {
       "query": "joyería",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
@@ -10243,9 +10663,9 @@
       "query": "juan pablo ramirez",
       "page": "https://artu.ai/autores/juan-pablo-ramirez/",
       "clicks": 0,
-      "impressions": 42,
+      "impressions": 41,
       "ctr": 0,
-      "position": 9
+      "position": 8.85
     },
     {
       "query": "juan pablo ramírez",
@@ -10283,9 +10703,9 @@
       "query": "la ley antilavado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 8.5
+      "position": 9
     },
     {
       "query": "lavado",
@@ -10355,9 +10775,9 @@
       "query": "ley anti lavado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 18,
       "ctr": 0,
-      "position": 8.38
+      "position": 8.67
     },
     {
       "query": "ley anti lavado de dinero",
@@ -10371,17 +10791,17 @@
       "query": "ley anti lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 47,
+      "impressions": 63,
       "ctr": 0,
-      "position": 7.26
+      "position": 7.7
     },
     {
       "query": "ley antilavado",
       "page": "https://artu.ai/articles/guia-basica-que-es-la-ley-antilavado-y-cuales-son-mis-obligaciones/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 34.5
+      "position": 35.14
     },
     {
       "query": "ley antilavado 2021",
@@ -10395,9 +10815,17 @@
       "query": "ley antilavado 2021",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 10,
       "ctr": 0,
-      "position": 13.88
+      "position": 13.3
+    },
+    {
+      "query": "ley antilavado 2025",
+      "page": "https://artu.ai/lfpiorpi/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
     },
     {
       "query": "ley antilavado 2026",
@@ -10467,65 +10895,73 @@
       "query": "ley antilavado de dinero",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 47,
+      "impressions": 64,
       "ctr": 0,
-      "position": 9.43
+      "position": 9.45
     },
     {
       "query": "ley antilavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#actividades",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 9.5
+      "position": 9.67
     },
     {
       "query": "ley antilavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#estructura",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 15,
       "ctr": 0,
-      "position": 10.13
+      "position": 10.07
     },
     {
       "query": "ley antilavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#historia",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 9.5
+      "position": 9.67
     },
     {
       "query": "ley antilavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#obligaciones",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 9.5
+      "position": 9.67
     },
     {
       "query": "ley antilavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#que-es",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 15,
       "ctr": 0,
-      "position": 10.13
+      "position": 10.07
     },
     {
       "query": "ley antilavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#reforma-2025",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 15,
       "ctr": 0,
-      "position": 10.13
+      "position": 10.07
     },
     {
       "query": "ley antilavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#umbrales",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 9.5
+      "position": 9.67
+    },
+    {
+      "query": "ley antilavado de dinero en mexico",
+      "page": "https://artu.ai/lfpiorpi/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
     },
     {
       "query": "ley antilavado en mexico",
@@ -10553,19 +10989,19 @@
     },
     {
       "query": "ley antilavado mexico",
-      "page": "https://artu.ai/articles/guia-basica-que-es-la-ley-antilavado-y-cuales-son-mis-obligaciones/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 60
-    },
-    {
-      "query": "ley antilavado mexico",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 33,
       "ctr": 0,
-      "position": 9.06
+      "position": 8.85
+    },
+    {
+      "query": "ley antilavado portal",
+      "page": "https://artu.ai/lfpiorpi/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7.5
     },
     {
       "query": "ley antilavado sat",
@@ -10579,9 +11015,9 @@
       "query": "ley antilavado sat",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 27,
       "ctr": 0,
-      "position": 6.47
+      "position": 6.41
     },
     {
       "query": "ley antilavado vigente",
@@ -10603,9 +11039,9 @@
       "query": "ley antilvado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 13,
       "ctr": 0,
-      "position": 8.5
+      "position": 8.62
     },
     {
       "query": "ley contra el lavado de dinero 2026",
@@ -10616,12 +11052,20 @@
       "position": 1
     },
     {
+      "query": "ley de actividades vulnerables",
+      "page": "https://artu.ai/lfpiorpi/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3.5
+    },
+    {
       "query": "ley de antilavado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 16,
       "ctr": 0,
-      "position": 7.17
+      "position": 7.75
     },
     {
       "query": "ley de antilavado de dinero",
@@ -10635,9 +11079,9 @@
       "query": "ley de antilavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 43,
       "ctr": 0,
-      "position": 7.08
+      "position": 7.02
     },
     {
       "query": "ley de depositos en efectivo 2026",
@@ -10667,65 +11111,65 @@
       "query": "ley de lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 116,
+      "impressions": 132,
       "ctr": 0,
-      "position": 7.17
+      "position": 7.51
     },
     {
       "query": "ley de lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#actividades",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 15,
       "ctr": 0,
-      "position": 10.1
+      "position": 10.13
     },
     {
       "query": "ley de lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#estructura",
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 49,
       "ctr": 0,
-      "position": 10.17
+      "position": 10.16
     },
     {
       "query": "ley de lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#historia",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 15,
       "ctr": 0,
-      "position": 10.1
+      "position": 10.13
     },
     {
       "query": "ley de lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#obligaciones",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 15,
       "ctr": 0,
-      "position": 10.1
+      "position": 10.13
     },
     {
       "query": "ley de lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#que-es",
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 49,
       "ctr": 0,
-      "position": 10.17
+      "position": 10.16
     },
     {
       "query": "ley de lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#reforma-2025",
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 49,
       "ctr": 0,
-      "position": 10.17
+      "position": 10.16
     },
     {
       "query": "ley de lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#umbrales",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 15,
       "ctr": 0,
-      "position": 10.1
+      "position": 10.13
     },
     {
       "query": "ley de manejo de efectivo",
@@ -10784,6 +11228,14 @@
       "position": 10
     },
     {
+      "query": "ley de prevencion de lavado de dinero",
+      "page": "https://artu.ai/lfpiorpi/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 11
+    },
+    {
       "query": "ley de prevención de lavado de dinero 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
@@ -10795,9 +11247,9 @@
       "query": "ley de prevención de lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 14,
       "ctr": 0,
-      "position": 8.67
+      "position": 8.86
     },
     {
       "query": "ley de prevención de lavado de dinero 2026",
@@ -10811,9 +11263,9 @@
       "query": "ley de prevención de lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#estructura",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 9.6
+      "position": 9.83
     },
     {
       "query": "ley de prevención de lavado de dinero 2026",
@@ -10835,17 +11287,17 @@
       "query": "ley de prevención de lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#que-es",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 9.6
+      "position": 9.83
     },
     {
       "query": "ley de prevención de lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#reforma-2025",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 9.6
+      "position": 9.83
     },
     {
       "query": "ley de prevención de lavado de dinero 2026",
@@ -10854,6 +11306,14 @@
       "impressions": 3,
       "ctr": 0,
       "position": 9
+    },
+    {
+      "query": "ley del efectivo en mexico",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     },
     {
       "query": "ley del efectivo mexico",
@@ -10880,6 +11340,14 @@
       "position": 13
     },
     {
+      "query": "ley efectivo mexico",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
       "query": "ley federal antilavado",
       "page": "https://artu.ai/articles/guia-basica-que-es-la-ley-antilavado-y-cuales-son-mis-obligaciones/",
       "clicks": 0,
@@ -10891,17 +11359,17 @@
       "query": "ley federal antilavado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 18,
       "ctr": 0,
-      "position": 8.86
+      "position": 9.11
     },
     {
       "query": "ley federal antilavado de dinero",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 7
+      "position": 4
     },
     {
       "query": "ley federal de antilavado",
@@ -10915,33 +11383,33 @@
       "query": "ley federal de prevencion e identificacion de operaciones con recursos ilicitos 2026",
       "page": "https://artu.ai/lfpiorpi/#estructura",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 10
+      "position": 10.5
     },
     {
       "query": "ley federal de prevencion e identificacion de operaciones con recursos ilicitos 2026",
       "page": "https://artu.ai/lfpiorpi/#que-es",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 10
+      "position": 10.5
     },
     {
       "query": "ley federal de prevencion e identificacion de operaciones con recursos ilicitos 2026",
       "page": "https://artu.ai/lfpiorpi/#reforma-2025",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 10
+      "position": 10.5
     },
     {
       "query": "ley federal de prevención de lavado de dinero",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 3.2
+      "position": 2.83
     },
     {
       "query": "ley federal de prevención e identificación de operaciones con recursos de procedencia ilícita",
@@ -11035,9 +11503,9 @@
       "query": "ley federal para la prevención e identificación de operaciones con recursos de procedencia ilícita",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 41,
+      "impressions": 42,
       "ctr": 0,
-      "position": 5.27
+      "position": 5.36
     },
     {
       "query": "ley federal para la prevención e identificación de operaciones con recursos de procedencia ilícita (lfpiorpi)",
@@ -11046,6 +11514,14 @@
       "impressions": 9,
       "ctr": 0,
       "position": 9.33
+    },
+    {
+      "query": "ley federal para la prevención e identificación de operaciones con recursos de procedencia ilícita (lfpiorpi).",
+      "page": "https://artu.ai/lfpiorpi/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
     },
     {
       "query": "ley federal para la prevención e identificación de operaciones con recursos de procedencia ilícita 2026",
@@ -11123,9 +11599,9 @@
       "query": "ley fiorpi",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 9.43
+      "position": 9.5
     },
     {
       "query": "ley fpiorpi",
@@ -11139,17 +11615,17 @@
       "query": "ley fpiorpi",
       "page": "https://artu.ai/articles/guia-basica-que-es-la-ley-antilavado-y-cuales-son-mis-obligaciones/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 57
+      "position": 58
     },
     {
       "query": "ley fpiorpi",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 50,
+      "impressions": 51,
       "ctr": 0,
-      "position": 9.26
+      "position": 9.24
     },
     {
       "query": "ley lavado de dinero",
@@ -11163,65 +11639,65 @@
       "query": "ley lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 31,
       "ctr": 0,
-      "position": 8.67
+      "position": 9.19
     },
     {
       "query": "ley lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#actividades",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 9.8
+      "position": 9.83
     },
     {
       "query": "ley lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#estructura",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 22,
       "ctr": 0,
-      "position": 10.21
+      "position": 10.32
     },
     {
       "query": "ley lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#historia",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 9.8
+      "position": 9.83
     },
     {
       "query": "ley lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#obligaciones",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 9.8
+      "position": 9.83
     },
     {
       "query": "ley lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#que-es",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 22,
       "ctr": 0,
-      "position": 10.21
+      "position": 10.32
     },
     {
       "query": "ley lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#reforma-2025",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 22,
       "ctr": 0,
-      "position": 10.21
+      "position": 10.32
     },
     {
       "query": "ley lavado de dinero 2026",
       "page": "https://artu.ai/lfpiorpi/#umbrales",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 9.8
+      "position": 9.83
     },
     {
       "query": "ley lavado de dinero mexico",
@@ -11235,17 +11711,17 @@
       "query": "ley lfpiorpi",
       "page": "https://artu.ai/articles/guia-basica-que-es-la-ley-antilavado-y-cuales-son-mis-obligaciones/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 37.75
+      "position": 37
     },
     {
       "query": "ley lfpiorpi",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 75,
+      "impressions": 79,
       "ctr": 0,
-      "position": 9.56
+      "position": 9.57
     },
     {
       "query": "ley lfpiorpi 2026",
@@ -11299,9 +11775,9 @@
       "query": "ley piorpi",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 286,
+      "impressions": 287,
       "ctr": 0,
-      "position": 8.81
+      "position": 8.85
     },
     {
       "query": "ley pld",
@@ -11315,9 +11791,9 @@
       "query": "ley pld 2026",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 16,
       "ctr": 0,
-      "position": 9.15
+      "position": 9.44
     },
     {
       "query": "ley pld mexico",
@@ -11339,9 +11815,9 @@
       "query": "ley priorpi",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 20,
       "ctr": 0,
-      "position": 8.84
+      "position": 8.9
     },
     {
       "query": "ley que tiene como objetivos que entidades no financieras identifiquen y generen avisos",
@@ -11427,9 +11903,9 @@
       "query": "lfpiorp",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 35,
       "ctr": 0,
-      "position": 9.22
+      "position": 9.17
     },
     {
       "query": "lfpiorpi",
@@ -11443,17 +11919,17 @@
       "query": "lfpiorpi",
       "page": "https://artu.ai/articles/guia-basica-que-es-la-ley-antilavado-y-cuales-son-mis-obligaciones/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 56.33
+      "position": 56.4
     },
     {
       "query": "lfpiorpi 2026",
       "page": "https://artu.ai/articles/guia-basica-que-es-la-ley-antilavado-y-cuales-son-mis-obligaciones/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 67.5
+      "position": 64
     },
     {
       "query": "lfpiorpi 2026",
@@ -11467,9 +11943,9 @@
       "query": "lfpiorpi 2026",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 71,
+      "impressions": 73,
       "ctr": 0,
-      "position": 10.99
+      "position": 10.7
     },
     {
       "query": "lfpiorpi actividades vulnerables",
@@ -11486,14 +11962,6 @@
       "impressions": 3,
       "ctr": 0,
       "position": 7.33
-    },
-    {
-      "query": "lfpiorpi que es",
-      "page": "https://artu.ai/articles/guia-basica-que-es-la-ley-antilavado-y-cuales-son-mis-obligaciones/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 41
     },
     {
       "query": "lfpiorpi que es",
@@ -11515,17 +11983,17 @@
       "query": "lfpiorpi que es",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 251,
+      "impressions": 261,
       "ctr": 0,
-      "position": 8.53
+      "position": 8.56
     },
     {
       "query": "lfpiorpi que significa",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 17,
       "ctr": 0,
-      "position": 9
+      "position": 8.53
     },
     {
       "query": "lfpiorpi significado",
@@ -11533,15 +12001,15 @@
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 6.43
+      "position": 6.29
     },
     {
       "query": "lfpiorpi vigente",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 8,
       "ctr": 0,
-      "position": 8.4
+      "position": 8.88
     },
     {
       "query": "lfpiorpi)",
@@ -11595,17 +12063,17 @@
       "query": "lfporpi",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 9
+      "position": 9.17
     },
     {
       "query": "lfpriopi",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 8.44
+      "position": 8.7
     },
     {
       "query": "lfpriori",
@@ -11619,9 +12087,17 @@
       "query": "lfpriorpi",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 38,
       "ctr": 0,
-      "position": 8.68
+      "position": 8.71
+    },
+    {
+      "query": "limite de compra",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
     },
     {
       "query": "limite de deposito en efectivo",
@@ -11635,7 +12111,31 @@
       "query": "limite de depositos en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 5.9
+    },
+    {
+      "query": "limite de depositos en efectivo 2026",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#parte-efectivo",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "query": "limite de depositos en efectivo 2026",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#tabla",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "query": "limite de dinero en efectivo",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
       "ctr": 0,
       "position": 6
     },
@@ -11643,9 +12143,9 @@
       "query": "limite de efectivo",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 25,
       "ctr": 0,
-      "position": 3.75
+      "position": 3.92
     },
     {
       "query": "limite de efectivo 2026",
@@ -11675,33 +12175,65 @@
       "query": "limite de efectivo ley antilavado 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 104,
+      "impressions": 111,
       "ctr": 0,
-      "position": 2.78
+      "position": 2.67
+    },
+    {
+      "query": "limite de efectivo ley antilavado 2026",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#giros",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
     },
     {
       "query": "limite de efectivo ley antilavado 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#multa",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 28,
       "ctr": 0,
-      "position": 3.52
+      "position": 3.5
+    },
+    {
+      "query": "limite de efectivo ley antilavado 2026",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#parte-efectivo",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "query": "limite de efectivo ley antilavado 2026",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#que-prohibe",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "query": "limite de efectivo ley antilavado 2026",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#reforma",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
     },
     {
       "query": "limite de efectivo ley antilavado 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#tabla",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 28,
       "ctr": 0,
-      "position": 3.52
+      "position": 3.5
     },
     {
       "query": "limite de efectivo para comprar un auto",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 41,
+      "impressions": 42,
       "ctr": 0,
-      "position": 5.15
+      "position": 5.45
     },
     {
       "query": "limite de efectivo para comprar una casa",
@@ -11715,25 +12247,73 @@
       "query": "limite de efectivo que puedes llevar",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 7.5
+      "position": 7.71
+    },
+    {
+      "query": "limite de efectivo que puedes llevar",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#giros",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "query": "limite de efectivo que puedes llevar",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#multa",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "query": "limite de efectivo que puedes llevar",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#parte-efectivo",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "query": "limite de efectivo que puedes llevar",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#que-prohibe",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "query": "limite de efectivo que puedes llevar",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#reforma",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "query": "limite de efectivo que puedes llevar",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#tabla",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
     },
     {
       "query": "limite de pago en efectivo",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 3
+      "position": 5
     },
     {
       "query": "limite de pago en efectivo para compra de auto",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 2.5
+      "position": 2.57
     },
     {
       "query": "limite de pago en efectivo para compra de casa 2026",
@@ -11755,17 +12335,17 @@
       "query": "limite de pagos en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 3.08
+      "position": 2.93
     },
     {
       "query": "limite de uso de efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 35,
+      "impressions": 37,
       "ctr": 0,
-      "position": 4.03
+      "position": 3.92
     },
     {
       "query": "limite depositos en efectivo 2026",
@@ -11835,15 +12415,15 @@
       "query": "limite efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 56,
+      "impressions": 57,
       "ctr": 0,
-      "position": 3.89
+      "position": 3.84
     },
     {
       "query": "limite efectivo 2026 inmuebles",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 16,
       "ctr": 0,
       "position": 4
     },
@@ -11851,65 +12431,65 @@
       "query": "limite efectivo ley antilavado",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 18,
       "ctr": 0,
-      "position": 5.44
+      "position": 5.39
     },
     {
       "query": "limite efectivo ley antilavado",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#giros",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 4.4
+      "position": 4.57
     },
     {
       "query": "limite efectivo ley antilavado",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#multa",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 4.4
+      "position": 4.57
     },
     {
       "query": "limite efectivo ley antilavado",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#parte-efectivo",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 4.4
+      "position": 4.57
     },
     {
       "query": "limite efectivo ley antilavado",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#que-prohibe",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 4.4
+      "position": 4.57
     },
     {
       "query": "limite efectivo ley antilavado",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#reforma",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 4.4
+      "position": 4.57
     },
     {
       "query": "limite efectivo ley antilavado",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#tabla",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 4.4
+      "position": 4.57
     },
     {
       "query": "limite en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 22,
       "ctr": 0,
-      "position": 3.9
+      "position": 4.05
     },
     {
       "query": "limite operaciones en efectivo",
@@ -11947,73 +12527,81 @@
       "query": "limite para depositos en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 20,
       "ctr": 0,
-      "position": 5.75
+      "position": 6
+    },
+    {
+      "query": "limite para pagar en efectivo",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
     },
     {
       "query": "limite para pago en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 3.33
+      "position": 3.5
     },
     {
       "query": "limite para pago en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#giros",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 5
+      "position": 4.5
     },
     {
       "query": "limite para pago en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#multa",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 5
+      "position": 4.5
     },
     {
       "query": "limite para pago en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#parte-efectivo",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 5
+      "position": 4.5
     },
     {
       "query": "limite para pago en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#que-prohibe",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 5
+      "position": 4.5
     },
     {
       "query": "limite para pago en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#reforma",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 5
+      "position": 4.5
     },
     {
       "query": "limite para pago en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#tabla",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 5
+      "position": 4.5
     },
     {
       "query": "limite para pagos en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 4.13
+      "position": 3.78
     },
     {
       "query": "limite plati numerar 2026",
@@ -12027,9 +12615,9 @@
       "query": "limite uso de efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 27,
       "ctr": 0,
-      "position": 3.76
+      "position": 3.56
     },
     {
       "query": "limites de efectivo ley antilavado",
@@ -12203,9 +12791,9 @@
       "query": "lpiorpi",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 35,
       "ctr": 0,
-      "position": 8.58
+      "position": 8.57
     },
     {
       "query": "lpriorpi",
@@ -12291,9 +12879,9 @@
       "query": "maximo de pago en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 3.5
+      "position": 3.4
     },
     {
       "query": "maximo de pago en efectivo 2026",
@@ -12371,7 +12959,7 @@
       "query": "maximo en efectivo para comprar una casa",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
       "position": 10
     },
@@ -12395,9 +12983,9 @@
       "query": "mejor software pld",
       "page": "https://artu.ai/",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 13,
       "ctr": 0,
-      "position": 11.93
+      "position": 12.38
     },
     {
       "query": "mejor software pld",
@@ -12409,19 +12997,11 @@
     },
     {
       "query": "mejor software pld",
-      "page": "https://artu.ai/articles/gestion-de-terceros-en-compliance-pld-como-blindar-tu-kyc-cuando-hay-intermediarios-comisionistas-y-proveedores-(lfpiorpi-software-pld)/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 33
-    },
-    {
-      "query": "mejor software pld",
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-cheques-de-viajero/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 27.6
+      "position": 25
     },
     {
       "query": "mejor software pld",
@@ -12435,9 +13015,9 @@
       "query": "mejor software pld",
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-obras-de-arte/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 32
+      "position": 43
     },
     {
       "query": "mejor software pld",
@@ -12449,59 +13029,43 @@
     },
     {
       "query": "mejor software pld",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-servicios-profesionales-independientes/",
+      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-tarjetas-servicios-credito-prepagadas/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 30
-    },
-    {
-      "query": "mejor software pld",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-tarjetas-servicios-credito-prepagadas/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 32.5
+      "position": 10
     },
     {
       "query": "mejor software pld",
       "page": "https://artu.ai/articles/software-pld-actividades-vulnerables-que-hay-en-el-mercado/",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 26,
       "ctr": 0,
-      "position": 6.52
-    },
-    {
-      "query": "mejor software pld",
-      "page": "https://artu.ai/pld-activos-virtuales/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 80
+      "position": 6.46
     },
     {
       "query": "mejor software pld",
       "page": "https://artu.ai/pld-sofomes/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 92.75
+      "position": 93
     },
     {
       "query": "mejor software pld",
       "page": "https://artu.ai/software/",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 23.7
+      "position": 23.36
     },
     {
       "query": "mejor software pld en mexico",
       "page": "https://artu.ai/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 34
+      "position": 41
     },
     {
       "query": "mejor software pld en mexico",
@@ -12523,9 +13087,9 @@
       "query": "mejor software pld en mexico",
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-cheques-de-viajero/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 19.67
+      "position": 21
     },
     {
       "query": "mejor software pld en mexico",
@@ -12547,33 +13111,17 @@
       "query": "mejor software pld en mexico",
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-servicios-profesionales-independientes/",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 23.33
-    },
-    {
-      "query": "mejor software pld en mexico",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-tarjetas-servicios-credito-prepagadas/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 45
+      "position": 24.63
     },
     {
       "query": "mejor software pld en mexico",
       "page": "https://artu.ai/articles/software-pld-actividades-vulnerables-que-hay-en-el-mercado/",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 20,
       "ctr": 0,
-      "position": 7.52
-    },
-    {
-      "query": "mejor software pld en mexico",
-      "page": "https://artu.ai/pld-activos-virtuales/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 85
+      "position": 7.5
     },
     {
       "query": "mejor software pld en mexico",
@@ -12587,9 +13135,9 @@
       "query": "mejor software pld en mexico",
       "page": "https://artu.ai/pld-sofomes/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 85.43
+      "position": 87.5
     },
     {
       "query": "mejor software pld en mexico",
@@ -12613,15 +13161,15 @@
       "clicks": 0,
       "impressions": 20,
       "ctr": 0,
-      "position": 15.3
+      "position": 15.2
     },
     {
       "query": "mejores software pld",
       "page": "https://artu.ai/software/",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 18.22
+      "position": 18.38
     },
     {
       "query": "mexico",
@@ -12651,9 +13199,9 @@
       "query": "monto de depositos en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6
+      "position": 7.67
     },
     {
       "query": "monto efectivo ley antilavado 2026",
@@ -12667,25 +13215,25 @@
       "query": "monto en efectivo ley antilavado 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 28,
       "ctr": 0,
-      "position": 3.44
+      "position": 3.18
     },
     {
       "query": "monto en efectivo ley antilavado 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#parte-efectivo",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 7,
       "ctr": 0,
-      "position": 4.5
+      "position": 5
     },
     {
       "query": "monto en efectivo ley antilavado 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#tabla",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 7,
       "ctr": 0,
-      "position": 4.5
+      "position": 5
     },
     {
       "query": "monto limite para depositos en efectivo 2026",
@@ -12712,6 +13260,14 @@
       "position": 7.6
     },
     {
+      "query": "monto maximo de pago en efectivo",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
       "query": "monto maximo efectivo compra inmueble 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
@@ -12731,9 +13287,9 @@
       "query": "monto maximo en efectivo para comprar una casa",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 8.92
+      "position": 9.07
     },
     {
       "query": "monto maximo pago en efectivo 2026",
@@ -12805,7 +13361,7 @@
       "clicks": 0,
       "impressions": 11,
       "ctr": 0,
-      "position": 3.36
+      "position": 3.09
     },
     {
       "query": "monto máximo",
@@ -12819,63 +13375,63 @@
       "query": "monto máximo en efectivo para comprar una casa 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#giros",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 5.07
+      "position": 5.38
     },
     {
       "query": "monto máximo en efectivo para comprar una casa 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#multa",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 5.07
+      "position": 5.38
     },
     {
       "query": "monto máximo en efectivo para comprar una casa 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#parte-efectivo",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 19,
       "ctr": 0,
-      "position": 5.06
+      "position": 5.32
     },
     {
       "query": "monto máximo en efectivo para comprar una casa 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#que-prohibe",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 5.07
+      "position": 5.38
     },
     {
       "query": "monto máximo en efectivo para comprar una casa 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#reforma",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 5.07
+      "position": 5.38
     },
     {
       "query": "monto máximo en efectivo para comprar una casa 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#tabla",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 19,
       "ctr": 0,
-      "position": 5.06
+      "position": 5.32
     },
     {
       "query": "monto máximo para depósitos en efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 32,
       "ctr": 0,
-      "position": 7.07
+      "position": 7.41
     },
     {
       "query": "monto máximo para pagar en efectivo ley antilavado 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#giros",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 29,
       "ctr": 0,
       "position": 4.17
     },
@@ -12883,7 +13439,7 @@
       "query": "monto máximo para pagar en efectivo ley antilavado 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#multa",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 29,
       "ctr": 0,
       "position": 4.17
     },
@@ -12891,15 +13447,15 @@
       "query": "monto máximo para pagar en efectivo ley antilavado 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#parte-efectivo",
       "clicks": 0,
-      "impressions": 34,
+      "impressions": 44,
       "ctr": 0,
-      "position": 4.12
+      "position": 4.09
     },
     {
       "query": "monto máximo para pagar en efectivo ley antilavado 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#que-prohibe",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 29,
       "ctr": 0,
       "position": 4.17
     },
@@ -12907,7 +13463,7 @@
       "query": "monto máximo para pagar en efectivo ley antilavado 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#reforma",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 29,
       "ctr": 0,
       "position": 4.17
     },
@@ -12915,9 +13471,9 @@
       "query": "monto máximo para pagar en efectivo ley antilavado 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/#tabla",
       "clicks": 0,
-      "impressions": 34,
+      "impressions": 44,
       "ctr": 0,
-      "position": 4.12
+      "position": 4.09
     },
     {
       "query": "monto permitido en efectivo 2026",
@@ -12961,19 +13517,11 @@
     },
     {
       "query": "nueva ley antilavado",
-      "page": "https://artu.ai/articles/guia-basica-que-es-la-ley-antilavado-y-cuales-son-mis-obligaciones/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 57
-    },
-    {
-      "query": "nueva ley antilavado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 19
+      "position": 17.33
     },
     {
       "query": "nueva ley antilavado 2026",
@@ -13019,17 +13567,25 @@
       "query": "pago en efectivo compra de inmuebles 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 23,
       "ctr": 0,
-      "position": 5.23
+      "position": 5.39
     },
     {
       "query": "pago en efectivo ley antilavado",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 7
+      "position": 8
+    },
+    {
+      "query": "pago maximo en efectivo",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     },
     {
       "query": "pago maximo en efectivo para una casa",
@@ -13219,9 +13775,9 @@
       "query": "personas expuestas políticamente pep",
       "page": "https://artu.ai/articles/personas-politicamente-expuestas-identificacion-seguimiento-reforzado/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 9.88
+      "position": 15.56
     },
     {
       "query": "personas politicamente expuestas",
@@ -13267,9 +13823,9 @@
       "query": "piorpi 2026",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 16,
       "ctr": 0,
-      "position": 9.6
+      "position": 10
     },
     {
       "query": "piorpi ley",
@@ -13307,9 +13863,9 @@
       "query": "plataforma de cálculo de riesgos",
       "page": "https://artu.ai/calculadora-de-riesgo/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 48
+      "position": 37.33
     },
     {
       "query": "pld",
@@ -13323,9 +13879,9 @@
       "query": "pld",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6
+      "position": 6.33
     },
     {
       "query": "pld",
@@ -13390,6 +13946,22 @@
       "impressions": 2,
       "ctr": 0,
       "position": 81.5
+    },
+    {
+      "query": "pld compliance",
+      "page": "https://artu.ai/articles/compliance-pld-ft-en-criptomonedas-y-criptonegocios-en-mexico-del-on-chain-al-expediente-listo-para-auditoria-(travel-rule-vasp-kyc-y-monitoreo)/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 37
+    },
+    {
+      "query": "pld compliance",
+      "page": "https://artu.ai/articles/compliance-pld-proteccion-de-datos-en-mexico-como-blindar-tu-kyc-y-tu-software-pld-sin-frenar-el-negocio-(lfpdppp-lfpiorpi)/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 67
     },
     {
       "query": "pld curso",
@@ -13513,6 +14085,30 @@
     },
     {
       "query": "pld software",
+      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-prestamos-mutuos-creditos-no-bancarios/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 32
+    },
+    {
+      "query": "pld software",
+      "page": "https://artu.ai/articles/software-pld-en-ventas-de-automoviles-en-mexico-por-que-es-indispensable-para-cumplir-lfpiorpi-kyc-umbrales-uma-y-avisos-sppld/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 98
+    },
+    {
+      "query": "pld software",
+      "page": "https://artu.ai/software-pld-para-actividades-vulnerables/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "query": "pld software",
       "page": "https://artu.ai/software/",
       "clicks": 0,
       "impressions": 3,
@@ -13587,9 +14183,9 @@
       "query": "portal antilavado",
       "page": "https://artu.ai/articles/guia-basica-que-es-la-ley-antilavado-y-cuales-son-mis-obligaciones/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 6,
       "ctr": 0,
-      "position": 25.25
+      "position": 18
     },
     {
       "query": "portal antilavado",
@@ -13707,9 +14303,9 @@
       "query": "portal ley antilavado 2026",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 55,
+      "impressions": 84,
       "ctr": 0,
-      "position": 6.15
+      "position": 5.8
     },
     {
       "query": "portal lfpiorpi",
@@ -13718,14 +14314,6 @@
       "impressions": 3,
       "ctr": 0,
       "position": 6
-    },
-    {
-      "query": "portal pld",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-arrendamiento-uso-goce-inmuebles/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 10
     },
     {
       "query": "portal pld",
@@ -13800,6 +14388,14 @@
       "position": 23
     },
     {
+      "query": "presentar ley antilavado",
+      "page": "https://artu.ai/lfpiorpi/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10
+    },
+    {
       "query": "prevencion de lavado de dinero",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
@@ -13814,6 +14410,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 10
+    },
+    {
+      "query": "priorpi",
+      "page": "https://artu.ai/lfpiorpi/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     },
     {
       "query": "prohibicion de efectivo",
@@ -13843,9 +14447,9 @@
       "query": "propietario real y beneficiario controlador",
       "page": "https://artu.ai/articles/beneficiario-controlador-y-dueno-beneficiario-en-mexico-el-dueno-real-que-tu-compliance-pld-no-puede-ignorar-(kyc-software-lfpiorpi)/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 5
+      "position": 6.33
     },
     {
       "query": "proveedor software",
@@ -13883,9 +14487,9 @@
       "query": "que artu",
       "page": "https://artu.ai/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 1.86
+      "position": 2.75
     },
     {
       "query": "que artu",
@@ -13987,17 +14591,17 @@
       "query": "que es la ley antilavado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 11,
       "ctr": 0,
-      "position": 5.44
+      "position": 5.45
     },
     {
       "query": "que es la ley antilavado de dinero",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 10.33
+      "position": 10.25
     },
     {
       "query": "que es la ley piorpi",
@@ -14051,7 +14655,7 @@
       "query": "que es lfpiorpi",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 67,
+      "impressions": 71,
       "ctr": 0,
       "position": 7.82
     },
@@ -14059,9 +14663,9 @@
       "query": "que es lfpiorpi en mexico",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 9.22
+      "position": 9.4
     },
     {
       "query": "que es persona expuesta políticamente (pep)",
@@ -14139,9 +14743,9 @@
       "query": "que significa lfpiorpi",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 33,
       "ctr": 0,
-      "position": 9.2
+      "position": 9.27
     },
     {
       "query": "que significa lpb",
@@ -14200,6 +14804,14 @@
       "position": 10
     },
     {
+      "query": "rebasaste el monto de pago sin contacto",
+      "page": "https://artu.ai/articulos/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 10.67
+    },
+    {
       "query": "reembolso prorrateado",
       "page": "https://artu.ai/politicas-de-devolucion/",
       "clicks": 0,
@@ -14211,9 +14823,9 @@
       "query": "reforma ley antilavado mexico",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 7,
       "ctr": 0,
-      "position": 23.2
+      "position": 23.29
     },
     {
       "query": "reforma pagos digitales",
@@ -14235,25 +14847,25 @@
       "query": "reglamento de la ley antilavado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 28,
       "ctr": 0,
-      "position": 24.63
+      "position": 23.93
     },
     {
       "query": "reglamento de la lfpiorpi",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 19
+      "position": 16.33
     },
     {
       "query": "reglamento ley antilavado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 16.5
+      "position": 16.8
     },
     {
       "query": "reglamento lfpiorpi",
@@ -14275,17 +14887,17 @@
       "query": "reglas de caracter general ley antilavado",
       "page": "https://artu.ai/articles/guia-basica-que-es-la-ley-antilavado-y-cuales-son-mis-obligaciones/",
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 26,
       "ctr": 0,
-      "position": 56.67
+      "position": 56.69
     },
     {
       "query": "reglas de caracter general ley antilavado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 13,
       "ctr": 0,
-      "position": 29.64
+      "position": 30.31
     },
     {
       "query": "reglas de caracter general lfpiorpi",
@@ -14363,33 +14975,33 @@
       "query": "restriccion de efectivo ley antilavado",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 24,
       "ctr": 0,
-      "position": 5.39
+      "position": 5.54
     },
     {
       "query": "restriccion de uso de efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 13,
       "ctr": 0,
-      "position": 5.09
+      "position": 4.77
     },
     {
       "query": "restriccion uso de efectivo 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 5
+      "position": 4.64
     },
     {
       "query": "restricción de uso de efectivo y metales 2026",
       "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 4.13
+      "position": 3.89
     },
     {
       "query": "rlfpiorpi",
@@ -14435,9 +15047,17 @@
       "query": "sat ley antilavado",
       "page": "https://artu.ai/lfpiorpi/",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 6.4
+      "position": 6.36
+    },
+    {
+      "query": "se puede abonar a un credito automotirz o hipotecario en efectivo en mexico",
+      "page": "https://artu.ai/articles/limite-efectivo-ley-antilavado-articulo-32/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     },
     {
       "query": "se puede comprar un auto de contado",
@@ -14593,27 +15213,19 @@
     },
     {
       "query": "sistema automatizado actividades vulnerables",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-arrendamiento-uso-goce-inmuebles/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 5
-    },
-    {
-      "query": "sistema automatizado actividades vulnerables",
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-donativos-asociaciones-sin-fines-de-lucro/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6.33
+      "position": 7
     },
     {
       "query": "sistema automatizado actividades vulnerables",
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-servicios-comercio-exterior-agentes-aduanales/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 6.33
+      "position": 7
     },
     {
       "query": "sistema automatizado actividades vulnerables",
@@ -14651,9 +15263,9 @@
       "query": "sistema automatizado actividades vulnerables",
       "page": "https://artu.ai/software-pld-para-actividades-vulnerables/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 79
+      "position": 48.5
     },
     {
       "query": "sistema automatizado actividades vulnerables",
@@ -14661,7 +15273,7 @@
       "clicks": 0,
       "impressions": 25,
       "ctr": 0,
-      "position": 11.12
+      "position": 10.76
     },
     {
       "query": "sistema automatizado pld",
@@ -14731,17 +15343,17 @@
       "query": "sistema automatizado pld",
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-traslado-custodia-dinero-valores/",
       "clicks": 0,
-      "impressions": 93,
+      "impressions": 100,
       "ctr": 0,
-      "position": 12.88
+      "position": 13.03
     },
     {
       "query": "sistema automatizado pld",
       "page": "https://artu.ai/articles/software-pld-actividades-vulnerables-que-hay-en-el-mercado/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 15,
       "ctr": 0,
-      "position": 79.69
+      "position": 75.93
     },
     {
       "query": "sistema automatizado pld",
@@ -14755,17 +15367,17 @@
       "query": "sistema automatizado pld",
       "page": "https://artu.ai/sistema-automatizado-pld/",
       "clicks": 0,
-      "impressions": 45,
+      "impressions": 47,
       "ctr": 0,
-      "position": 11.84
+      "position": 12.15
     },
     {
       "query": "sistema automatizado pld",
       "page": "https://artu.ai/software/",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 29,
       "ctr": 0,
-      "position": 21.32
+      "position": 20.69
     },
     {
       "query": "sistema de pld",
@@ -14779,17 +15391,33 @@
       "query": "sistema de pld",
       "page": "https://artu.ai/articles/software-pld-actividades-vulnerables-que-hay-en-el-mercado/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 43.25
+      "position": 49.2
+    },
+    {
+      "query": "sistema de pld",
+      "page": "https://artu.ai/sistema-automatizado-pld/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 21
+    },
+    {
+      "query": "sistema de pld",
+      "page": "https://artu.ai/software/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 13
     },
     {
       "query": "sistema pld",
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-arrendamiento-uso-goce-inmuebles/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 57
+      "position": 24
     },
     {
       "query": "sistema pld",
@@ -14803,391 +15431,15 @@
       "query": "sistema pld",
       "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-prestamos-mutuos-creditos-no-bancarios/",
       "clicks": 0,
-      "impressions": 10,
-      "ctr": 0,
-      "position": 14
-    },
-    {
-      "query": "sistema pld",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-servicios-comercio-exterior-agentes-aduanales/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 18
-    },
-    {
-      "query": "sistema pld",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-traslado-custodia-dinero-valores/",
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 11.18
-    },
-    {
-      "query": "sistema pld",
-      "page": "https://artu.ai/sistema-automatizado-pld/",
-      "clicks": 0,
-      "impressions": 21,
-      "ctr": 0,
-      "position": 9.71
-    },
-    {
-      "query": "site:inegi.org.mx uma 2026 117.31 valor diario",
-      "page": "https://artu.ai/articles/umbrales-uma-2026-valor-diario-117-mxn-actualizado/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
-    },
-    {
-      "query": "soft para pld",
-      "page": "https://artu.ai/articles/guia-por-que-tu-inmobiliaria-necesita-un-software-pld-(cumplimiento-lfpiorpi)-en-mexico/",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 83.4
-    },
-    {
-      "query": "soft para pld",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-prestamos-mutuos-creditos-no-bancarios/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 57
-    },
-    {
-      "query": "soft para pld",
-      "page": "https://artu.ai/articles/software-pld-actividades-vulnerables-que-hay-en-el-mercado/",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 24
-    },
-    {
-      "query": "soft para pld",
-      "page": "https://artu.ai/pld-sofomes/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 49
-    },
-    {
-      "query": "soft para pld",
-      "page": "https://artu.ai/software/",
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 16.91
-    },
-    {
-      "query": "software antifraude",
-      "page": "https://artu.ai/software/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 44
-    },
-    {
-      "query": "software antilavado",
-      "page": "https://artu.ai/articles/automatizar-la-ley-antilavado-en-mexico-guia-2025-paso-a-paso/",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 5.5
-    },
-    {
-      "query": "software antilavado",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-donativos-asociaciones-sin-fines-de-lucro/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 42.33
-    },
-    {
-      "query": "software antilavado",
-      "page": "https://artu.ai/articles/software-pld-actividades-vulnerables-que-hay-en-el-mercado/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 62
-    },
-    {
-      "query": "software antilavado",
-      "page": "https://artu.ai/software-pld-para-actividades-vulnerables/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 15
-    },
-    {
-      "query": "software antilavado",
-      "page": "https://artu.ai/software/",
-      "clicks": 0,
-      "impressions": 23,
-      "ctr": 0,
-      "position": 17
-    },
-    {
-      "query": "software antilavado méxico",
-      "page": "https://artu.ai/articles/software-pld-actividades-vulnerables-que-hay-en-el-mercado/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 49
-    },
-    {
-      "query": "software antilavado méxico",
-      "page": "https://artu.ai/articulos/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 44
-    },
-    {
-      "query": "software antilavado méxico",
-      "page": "https://artu.ai/lfpiorpi/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 39
-    },
-    {
-      "query": "software antilavado méxico",
-      "page": "https://artu.ai/software/",
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 11.36
-    },
-    {
-      "query": "software automatizado pld",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-cheques-de-viajero/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "query": "software automatizado pld",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-donativos-asociaciones-sin-fines-de-lucro/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 76
-    },
-    {
-      "query": "software automatizado pld",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-prestamos-mutuos-creditos-no-bancarios/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 91
-    },
-    {
-      "query": "software automatizado pld",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-tarjetas-servicios-credito-prepagadas/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 99
-    },
-    {
-      "query": "software automatizado pld",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-traslado-custodia-dinero-valores/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 94
-    },
-    {
-      "query": "software automatizado pld",
-      "page": "https://artu.ai/articles/software-pld-actividades-vulnerables-que-hay-en-el-mercado/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 41.5
-    },
-    {
-      "query": "software automatizado pld",
-      "page": "https://artu.ai/sistema-automatizado-pld/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 26.67
-    },
-    {
-      "query": "software automatizado pld",
-      "page": "https://artu.ai/software/",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 7.08
-    },
-    {
-      "query": "software de cobranza para inmobiliarias en méxico",
-      "page": "https://artu.ai/articles/guia-por-que-tu-inmobiliaria-necesita-un-software-pld-(cumplimiento-lfpiorpi)-en-mexico/",
-      "clicks": 0,
-      "impressions": 13,
-      "ctr": 0,
-      "position": 19.92
-    },
-    {
-      "query": "software de crédito para financieras sofom con pld",
-      "page": "https://artu.ai/pld-sofomes/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 7.5
-    },
-    {
-      "query": "software de prevencion de lavado de dinero",
-      "page": "https://artu.ai/articles/software-pld-actividades-vulnerables-que-hay-en-el-mercado/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 63
-    },
-    {
-      "query": "software de prevencion de lavado de dinero",
-      "page": "https://artu.ai/software/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 26.67
-    },
-    {
-      "query": "software de prevención de lavado de dinero",
-      "page": "https://artu.ai/software/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 34
-    },
-    {
-      "query": "software de solución de bienes de consumo",
-      "page": "https://artu.ai/software/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 78
-    },
-    {
-      "query": "software para pld",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-donativos-asociaciones-sin-fines-de-lucro/",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 72.6
-    },
-    {
-      "query": "software para pld",
-      "page": "https://artu.ai/articles/software-pld-actividades-vulnerables-que-hay-en-el-mercado/",
-      "clicks": 0,
-      "impressions": 13,
-      "ctr": 0,
-      "position": 52.38
-    },
-    {
-      "query": "software para pld",
-      "page": "https://artu.ai/articulos/",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 39.75
-    },
-    {
-      "query": "software para pld",
-      "page": "https://artu.ai/pld-activos-virtuales/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 75
-    },
-    {
-      "query": "software para pld",
-      "page": "https://artu.ai/pld-sofomes/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 39
-    },
-    {
-      "query": "software para pld",
-      "page": "https://artu.ai/sistema-automatizado-pld/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 77.5
-    },
-    {
-      "query": "software para pld",
-      "page": "https://artu.ai/software-pld-para-actividades-vulnerables/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
-    },
-    {
-      "query": "software para pld",
-      "page": "https://artu.ai/software/",
-      "clicks": 0,
-      "impressions": 26,
-      "ctr": 0,
-      "position": 19.35
-    },
-    {
-      "query": "software para sofom",
-      "page": "https://artu.ai/pld-sofomes/",
-      "clicks": 0,
       "impressions": 9,
       "ctr": 0,
-      "position": 28.56
-    },
-    {
-      "query": "software para sofome",
-      "page": "https://artu.ai/pld-sofomes/",
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 18.27
-    },
-    {
-      "query": "software para sofomes",
-      "page": "https://artu.ai/pld-sofomes/",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 11.75
-    },
-    {
-      "query": "software pld",
-      "page": "https://artu.ai/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 23.67
-    },
-    {
-      "query": "software pld",
-      "page": "https://artu.ai/articles/compliance-pld-proteccion-de-datos-en-mexico-como-blindar-tu-kyc-y-tu-software-pld-sin-frenar-el-negocio-(lfpdppp-lfpiorpi)/",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 25.71
-    },
-    {
-      "query": "software pld",
-      "page": "https://artu.ai/articles/guia-sistema-automatizado-pld-donativos-asociaciones-sin-fines-de-lucro/",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 68.86
+      "position": 14.33
     }
   ],
   "counts": {
     "query_pages": 1000,
-    "top_queries": 774,
-    "top_pages": 120,
+    "top_queries": 809,
+    "top_pages": 121,
     "countries": 100,
     "devices": 3,
     "days": 26
